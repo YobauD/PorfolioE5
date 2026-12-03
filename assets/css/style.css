@@ -1299,3 +1299,7 @@ h1, h2, h3, h4 {
 
 /* Accueil : le titre ouvre directement le hero (plus de pastille au-dessus) */
 .hero-title:first-child { margin-top: 0; }
+
+/* Bandeau de l'accueil à trois chiffres */
+.band-grid--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 680px) { .band-grid--3 { grid-template-columns: 1fr; gap: 22px; } }
