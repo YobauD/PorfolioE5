@@ -1303,3 +1303,6 @@ h1, h2, h3, h4 {
 /* Bandeau de l'accueil à trois chiffres */
 .band-grid--3 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 680px) { .band-grid--3 { grid-template-columns: 1fr; gap: 22px; } }
+.band-grid--2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 680px) { .band-grid--2 { grid-template-columns: 1fr; gap: 22px; } }
+.modal:focus-visible { outline: none; }
