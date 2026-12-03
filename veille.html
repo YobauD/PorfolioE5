@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille technologique | Yobau Doguie</title>
+  <meta name="description" content="Veille technologique : les passkeys et la fin des mots de passe (FIDO2, WebAuthn).">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Les textes à personnaliser sont repérés par « À COMPLÉTER » ou la classe .todo -->
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Yobau Doguie, accueil">Yobau<span>.</span></a>
+    <nav class="nav" id="main-nav" aria-label="Navigation principale">
+      <a class="nav-link" href="index.html">Accueil</a>
+      <a class="nav-link" href="a-propos.html">À propos</a>
+      <a class="nav-link" href="projets.html">Projets</a>
+      <a class="nav-link" href="veille.html" aria-current="page">Veille</a>
+      <div class="nav-item nav-item--dropdown">
+        <button class="nav-link" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-e5">
+          E5 <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="dropdown" id="menu-e5">
+          <a class="dropdown-link" href="e5.html"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><span><span class="dropdown-title">Présentation de l'épreuve</span><span class="dropdown-desc">Compétences du bloc 1</span></span></a>
+          <a class="dropdown-link" href="e5.html#tableau"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/></svg></span><span><span class="dropdown-title">Tableau de synthèse</span><span class="dropdown-desc">Réalisations et compétences</span></span></a>
+          <a class="dropdown-link" href="e5.html#documentation"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span><span class="dropdown-title">Documentation</span><span class="dropdown-desc">Rapports et notes de synthèse</span></span></a>
+          <div class="dropdown-sep" role="presentation"></div>
+          <a class="dropdown-link" href="certification.html"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span><span><span class="dropdown-title">Certification</span><span class="dropdown-desc">Attestations et certificats</span></span></a>
+        </div>
+      </div>
+      <a class="nav-link nav-contact" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--dark btn--sm" href="contact.html">Me contacter</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><svg class="icon icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="contenu">
+<section class="page-hero">
+  <div class="container">
+    <span class="badge">Veille technologique</span>
+    <h1><span class="gradient-text">La fin des mots de passe</span></h1>
+    <p>Mon sujet de veille : les passkeys, ou clés d'accès, une connexion sans mot de passe fondée sur les standards FIDO2 et WebAuthn.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <article class="card veille-main">
+      <div class="veille-title"><span class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></svg></span><h2>Les passkeys</h2></div>
+      <p class="lead">Une passkey remplace le mot de passe par une paire de clés cryptographiques. L'utilisateur se connecte avec son empreinte, son visage ou le code de son appareil, et il n'a plus aucun secret à retenir ni à se faire voler.</p>
+      <h3>Pourquoi ce sujet</h3>
+      <p>En première année, j'ai relié GLPI et Nextcloud à l'Active Directory pour que chacun n'ait qu'un seul mot de passe. Les passkeys vont plus loin : elles suppriment le mot de passe lui-même. En tant que développeur SLAM, c'est une fonctionnalité que je pourrai intégrer dans mes propres applications web.</p>
+      <div class="callout">
+        <h3>Qu'est-ce que cette veille m'apporte ?</h3>
+        <p>Elle m'oblige à comprendre la cryptographie à clé publique en pratique et à suivre un standard qui évolue vite. J'apprends aussi à croiser les sources : chiffres de l'industrie, avis des autorités françaises et retours d'éditeurs.</p>
+        <h3>À quoi cela sert-il pour une entreprise ?</h3>
+        <p>Je peux conseiller une organisation sur une méthode de connexion qui résiste à l'hameçonnage, réduit les demandes de réinitialisation de mot de passe au helpdesk et respecte les recommandations de la CNIL.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="docs/veille-note-synthese.pdf" download><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Note de synthèse (PDF)</a>
+        <a class="btn btn--light" href="e5.html#tableau">Voir dans le tableau E5</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Comment fonctionne une passkey</h2>
+      <p>Quatre étapes, de l'inscription à la connexion.</p>
+    </div>
+    <ol class="grid-4 steps"><li class="card step-card">
+  <span class="step-num">1</span>
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></svg></div>
+  <h3>Création</h3>
+  <p>Au moment de l'inscription, l'appareil génère une paire de clés propre au site. Seule la clé publique est envoyée au serveur.</p>
+</li><li class="card step-card">
+  <span class="step-num">2</span>
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg></div>
+  <h3>Stockage</h3>
+  <p>La clé privée reste sur l'appareil ou dans le gestionnaire de mots de passe, protégée par l'empreinte, le visage ou un code.</p>
+</li><li class="card step-card">
+  <span class="step-num">3</span>
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div>
+  <h3>Défi</h3>
+  <p>À la connexion, le serveur envoie un défi aléatoire. L'appareil le signe avec la clé privée, après vérification locale de l'utilisateur.</p>
+</li><li class="card step-card">
+  <span class="step-num">4</span>
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+  <h3>Vérification</h3>
+  <p>Le serveur vérifie la signature avec la clé publique. Aucun secret ne circule et la clé est liée au domaine : un faux site ne peut rien en tirer.</p>
+</li></ol>
+  </div>
+</section>
+
+<div class="container">
+  <div class="band band--flat">
+    <svg class="band-squiggle" viewBox="0 0 1200 400" fill="none" aria-hidden="true"><path d="M20 360 C 140 220 240 90 300 120 C 360 150 250 330 320 340 C 390 350 520 40 600 60 C 680 80 560 330 640 340 C 720 350 840 60 920 80 C 1000 100 900 320 980 330 C 1060 340 1140 200 1190 140" stroke="currentColor" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="band-grid">
+      <div><span class="stat-value">7 Md</span><span class="stat-label">passkeys en service selon la FIDO Alliance (octobre 2026)</span></div>
+      <div><span class="stat-value">1 sur 3</span><span class="stat-label">connexions réussies passe désormais par une passkey</span></div>
+      <div><span class="stat-value">98 %</span><span class="stat-label">de connexions réussies par passkey chez Microsoft, contre 32 % par mot de passe</span></div>
+      <div><span class="stat-value">42 %</span><span class="stat-label">seulement des comptes éligibles en ont activé une</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Fil de veille</h2>
+      <p>Les actualités marquantes, de la plus ancienne à la plus récente, avec mon analyse.</p>
+    </div>
+    <ol class="timeline"><li class="tl-item">
+  <article class="card news-card">
+    <span class="date-pill">20 mars 2025</span>
+    <h3>La CNIL publie sa recommandation sur l'authentification multifacteur</h3>
+    <p>Adoptée le 20 mars et publiée le 1er avril 2025, elle s'adresse aux professionnels de tous secteurs et aux fournisseurs de solutions MFA.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Le cadre français pousse vers des méthodes plus robustes que le seul mot de passe : un argument à citer face à un client.</p>
+    <a class="source-link" href="https://www.cnil.fr/fr/recommandation-mfa" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : CNIL</a>
+  </article>
+</li><li class="tl-item">
+  <article class="card news-card">
+    <span class="date-pill">1er mai 2025</span>
+    <h3>Microsoft supprime le mot de passe des nouveaux comptes</h3>
+    <p>Les nouveaux comptes Microsoft sont désormais sans mot de passe par défaut. Selon Microsoft, 98 % des connexions par passkey aboutissent, contre 32 % avec un mot de passe.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Quand un éditeur de cette taille change son comportement par défaut, les utilisateurs de mes futurs clients y seront habitués.</p>
+    <a class="source-link" href="https://www.microsoft.com/security/blog/2025/05/01/pushing-passkeys-forward-microsofts-latest-updates-for-simpler-safer-sign-ins" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Microsoft Security Blog</a>
+  </article>
+</li><li class="tl-item">
+  <article class="card news-card">
+    <span class="date-pill">Décembre 2025</span>
+    <h3>L'ANSSI émet une réserve sur la biométrie des smartphones</h3>
+    <p>Dans un rapport sur les capacités d'intrusion commerciales, l'ANSSI conseille de déverrouiller son téléphone avec un code à six chiffres plutôt que par biométrie.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Un point de vigilance utile : la sécurité d'une passkey dépend aussi de la façon dont l'appareil est déverrouillé.</p>
+    <a class="source-link" href="https://www.biometricupdate.com/202512/anssi-advices-replacing-mobile-device-biometrics-with-6-digit-password" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Biometric Update</a>
+  </article>
+</li><li class="tl-item">
+  <article class="card news-card">
+    <span class="date-pill">7 mai 2026</span>
+    <h3>Journée mondiale des passkeys : 5 milliards en service</h3>
+    <p>La FIDO Alliance estime à 5 milliards le nombre de passkeys utilisées. Son rapport State of Passkeys 2026 indique que 90 % des consommateurs les connaissent et que 75 % en ont activé sur au moins un compte.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> La notoriété n'est plus un frein : le sujet passe de la curiosité technique au besoin concret.</p>
+    <a class="source-link" href="https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : FIDO Alliance</a>
+  </article>
+</li><li class="tl-item tl-item--now">
+  <article class="card news-card">
+    <span class="date-pill">30 octobre 2026</span>
+    <h3>Passkey Index 2026 : plus d'une connexion sur trois</h3>
+    <p>La FIDO Alliance compte 7 milliards de passkeys. Plus d'un tiers des connexions réussies passent par une passkey, mais seuls 42 % des comptes éligibles en ont activé une.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> L'écart entre comptes compatibles et comptes équipés montre que l'ergonomie de l'inscription reste le vrai enjeu pour un développeur.</p>
+    <a class="source-link" href="https://fidoalliance.org/biometric-update-fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : FIDO Alliance</a>
+  </article>
+</li></ol>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Mes outils de veille</h2>
+      <p>Une veille organisée : des sources automatiques et des sources choisies à la main.</p>
+    </div>
+    <div class="grid-4"><article class="card">
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg></div>
+  <h3>Agrégateur RSS</h3>
+  <p class="issuer">Feedly</p>
+  <p>Flux de la FIDO Alliance, du CERT-FR, de la CNIL et de sites spécialisés, lus chaque semaine.</p>
+</article><article class="card">
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+  <h3>Alertes automatiques</h3>
+  <p class="issuer">Google Alerts</p>
+  <p>Mots-clés suivis : « passkey », « WebAuthn », « authentification sans mot de passe ».</p>
+</article><article class="card">
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div>
+  <h3>Sources officielles</h3>
+  <p class="issuer">ANSSI, CNIL, CERT-FR</p>
+  <p>Guides, recommandations et alertes de sécurité des autorités françaises.</p>
+</article><article class="card">
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+  <h3>Réseau professionnel</h3>
+  <p class="issuer">LinkedIn</p>
+  <p>Comptes de la FIDO Alliance, de l'ANSSI et de développeurs spécialisés en identité numérique.</p>
+</article></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+      <h2 style="font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-0.035em">Mon bilan</h2>
+      <p style="margin-top:14px;font-size:1.1rem">Les passkeys sont passées du statut d'expérimentation à celui d'usage courant, mais le mot de passe ne disparaîtra pas du jour au lendemain.</p>
+    </div>
+    <div class="callout">
+      <h3>Les limites à garder en tête</h3>
+      <p>Beaucoup de comptes compatibles n'ont toujours pas de passkey, et la sécurité dépend du verrouillage de l'appareil. Une application doit donc prévoir une méthode de secours sûre.</p>
+      <h3>Dans mes projets</h3>
+      <p>Prochaine étape : ajouter une connexion par passkey à Ticket Tournelle avec l'API WebAuthn du navigateur et une bibliothèque PHP côté serveur.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html">Yobau<span>.</span></a>
+        <p>Étudiant en BTS SIO option SLAM au lycée La Tournelle, à La Garenne-Colombes. Portfolio de l'épreuve E5, session 2027.</p>
+        <div class="socials">
+          <a class="social" href="https://www.linkedin.com/in/yobau-doguie-4342543a0" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a class="social" href="https://github.com/YobauD" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-8-2"/></svg></a>
+          <a class="social" href="contact.html" aria-label="Formulaire de contact"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2>Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille technologique</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Épreuve E5</h2>
+        <ul class="footer-links">
+          <li><a href="e5.html">Présentation</a></li>
+          <li><a href="e5.html#tableau">Tableau de synthèse</a></li>
+          <li><a href="e5.html#documentation">Documentation</a></li>
+          <li><a href="certification.html">Certification</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Yobau Doguie. Tous droits réservés.</span>
+      <span>BTS Services informatiques aux organisations</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

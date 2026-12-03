@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | Yobau Doguie</title>
+  <meta name="description" content="Parcours, formation BTS SIO SLAM, expériences et ambitions professionnelles.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Les textes à personnaliser sont repérés par « À COMPLÉTER » ou la classe .todo -->
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Yobau Doguie, accueil">Yobau<span>.</span></a>
+    <nav class="nav" id="main-nav" aria-label="Navigation principale">
+      <a class="nav-link" href="index.html">Accueil</a>
+      <a class="nav-link" href="a-propos.html" aria-current="page">À propos</a>
+      <a class="nav-link" href="projets.html">Projets</a>
+      <a class="nav-link" href="veille.html">Veille</a>
+      <div class="nav-item nav-item--dropdown">
+        <button class="nav-link" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-e5">
+          E5 <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="dropdown" id="menu-e5">
+          <a class="dropdown-link" href="e5.html"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><span><span class="dropdown-title">Présentation de l'épreuve</span><span class="dropdown-desc">Compétences du bloc 1</span></span></a>
+          <a class="dropdown-link" href="e5.html#tableau"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/></svg></span><span><span class="dropdown-title">Tableau de synthèse</span><span class="dropdown-desc">Réalisations et compétences</span></span></a>
+          <a class="dropdown-link" href="e5.html#documentation"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><span><span class="dropdown-title">Documentation</span><span class="dropdown-desc">Rapports et notes de synthèse</span></span></a>
+          <div class="dropdown-sep" role="presentation"></div>
+          <a class="dropdown-link" href="certification.html"><span class="dropdown-icon"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span><span><span class="dropdown-title">Certification</span><span class="dropdown-desc">Attestations et certificats</span></span></a>
+        </div>
+      </div>
+      <a class="nav-link nav-contact" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--dark btn--sm" href="contact.html">Me contacter</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><svg class="icon icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="contenu">
+<section class="page-hero">
+  <div class="container">
+    <span class="badge">À propos</span>
+    <h1><span class="gradient-text">Mon parcours</span></h1>
+    <p>D'où je viens, ce que j'ai appris en BTS SIO et ce que je vise après.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <article class="card profile-card">
+      <div class="profile-avatar"><span class="monogram monogram--sm" aria-hidden="true">YD</span></div>
+      <div>
+        <h2>Yobau Doguie</h2>
+        <p class="lead">Étudiant en deuxième année de BTS SIO option SLAM, je développe des applications web et je m'intéresse à tout ce qui les fait fonctionner : bases de données, serveurs et réseaux. Sérieux, ponctuel et motivé, j'ai le sens du relationnel et j'aime travailler en équipe.</p>
+        <dl class="facts">
+          <div class="fact"><dt>Formation</dt><dd>BTS SIO, option SLAM</dd></div>
+          <div class="fact"><dt>Établissement</dt><dd>Lycée La Tournelle, La Garenne-Colombes</dd></div>
+          <div class="fact"><dt>Recherche</dt><dd>Contrat étudiant</dd></div>
+        </dl>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="contact.html"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Me contacter</a>
+          <a class="btn btn--light" href="projets.html">Voir mes projets</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head">
+      <h2>Formation</h2>
+      <p>Les grandes étapes, de la plus ancienne à la plus récente.</p>
+    </div>
+    <ol class="timeline"><li class="tl-item">
+  <div class="card">
+    <span class="date-pill">2023 - 2025</span>
+    <h3>Baccalauréat STMG</h3>
+    <p>Lycée Évariste Galois, Sartrouville. Sciences et technologies du management et de la gestion : une base solide en organisation, gestion et communication.</p>
+  </div>
+</li><li class="tl-item">
+  <div class="card">
+    <span class="date-pill">2025 - 2026</span>
+    <h3>BTS SIO, première année</h3>
+    <p>Lycée des métiers La Tournelle, La Garenne-Colombes. Tronc commun SISR et SLAM : réseaux Cisco, Windows Server et Active Directory, GLPI, bases du développement et des bases de données.</p>
+  </div>
+</li><li class="tl-item">
+  <div class="card">
+    <span class="date-pill">Mai - juin 2026</span>
+    <h3>Stage de première année</h3>
+    <p><span class="todo">Entreprise, ville et missions principales à compléter.</span></p>
+  </div>
+</li><li class="tl-item tl-item--now">
+  <div class="card">
+    <span class="date-pill">2026 - 2027</span>
+    <h3>BTS SIO, deuxième année option SLAM</h3>
+    <p>Spécialisation en développement : programmation objet, bases de données, applications web, sécurité applicative. Préparation des épreuves E5 et E6.</p>
+  </div>
+</li><li class="tl-item">
+  <div class="card">
+    <span class="date-pill">Après le BTS</span>
+    <h3>Poursuite d'études</h3>
+    <p><span class="todo">Licence professionnelle ou bachelor en développement, idéalement en alternance. À adapter.</span></p>
+  </div>
+</li></ol>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Expériences professionnelles</h2>
+      <p>Emplois, engagement associatif et stages qui ont complété ma formation.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card xp-card">
+        <div class="xp-head"><span class="date-pill">Août 2026</span><span class="kind-pill">Job étudiant</span></div>
+        <h3>Préparateur de commandes</h3>
+        <p class="org">Impekkable, Sartrouville</p>
+        <ul class="check-list">
+          <li>Préparation et conditionnement des commandes selon les procédures et les délais</li>
+          <li>Contrôle de la conformité des produits et gestion des stocks</li>
+          <li>Respect des règles d'hygiène, de sécurité et de manutention</li>
+          <li>Autonomie et rigueur en travail de nuit, à cadence soutenue</li>
+        </ul>
+      </article>
+      <article class="card xp-card">
+        <div class="xp-head"><span class="date-pill">Juillet 2025</span><span class="kind-pill">Bénévolat</span></div>
+        <h3>Animateur bénévole</h3>
+        <p class="org">Association Les Pépites, Sartrouville</p>
+        <ul class="check-list">
+          <li>Mise en place d'activités culturelles et éducatives</li>
+          <li>Encadrement et accompagnement d'enfants pendant les activités</li>
+          <li>Organisation et bon déroulement des événements</li>
+          <li>Travail en équipe et communication</li>
+        </ul>
+      </article>
+      <article class="card xp-card">
+        <div class="xp-head"><span class="date-pill"><span class="todo">Dates</span></span><span class="kind-pill">Stage BTS</span></div>
+        <h3><span class="todo">Intitulé du stage</span></h3>
+        <p class="org"><span class="todo">Entreprise, ville</span></p>
+        <ul class="check-list">
+          <li><span class="todo">Mission principale</span></li>
+          <li><span class="todo">Technologies utilisées</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Ma boîte à outils</h2>
+      <p>Les langages, systèmes et logiciels que j'utilise dans mes projets.</p>
+    </div>
+    <div class="grid-4"><article class="card"><div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><h3>Langages</h3><div style="margin-top:16px"><ul class="tags"><li class="tag">PHP</li><li class="tag">JavaScript</li><li class="tag">HTML5</li><li class="tag">CSS3</li><li class="tag">SQL</li></ul></div></article><article class="card"><div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div><h3>Données</h3><div style="margin-top:16px"><ul class="tags"><li class="tag">MySQL</li><li class="tag">MariaDB</li><li class="tag">MCD / MLD</li><li class="tag">phpMyAdmin</li></ul></div></article><article class="card"><div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></svg></div><h3>Systèmes et réseaux</h3><div style="margin-top:16px"><ul class="tags"><li class="tag">Windows Server</li><li class="tag">Active Directory</li><li class="tag">Debian</li><li class="tag">Cisco IOS</li><li class="tag">GNS3</li></ul></div></article><article class="card"><div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Outils</h3><div style="margin-top:16px"><ul class="tags"><li class="tag">Git / GitHub</li><li class="tag">VS Code</li><li class="tag">GLPI</li><li class="tag">VMware</li><li class="tag">Nextcloud</li></ul></div></article></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Mes qualités professionnelles</h2>
+      <p>Des savoir-être acquis au contact des clients, des enfants et des équipes.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card skill-card skill-card--featured">
+        <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Relation client</h3>
+        <ul class="check-list check-list--light">
+          <li>Accueil et orientation des clients</li>
+          <li>Sens du service et de l'écoute</li>
+          <li>Communication claire et courtoise</li>
+        </ul>
+      </article>
+      <article class="card skill-card">
+        <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 7v7"/><path d="M12 7v4"/><path d="M16 7v9"/></svg></div>
+        <h3>Organisation et travail en équipe</h3>
+        <ul class="check-list">
+          <li>Travail collaboratif</li>
+          <li>Respect des consignes et des procédures</li>
+          <li>Ponctualité et fiabilité</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+      <h2 style="font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-0.035em">Mes ambitions</h2>
+      <p style="margin-top:14px;font-size:1.1rem">Devenir développeur capable de comprendre toute la chaîne, du code à l'infrastructure qui l'héberge.</p>
+    </div>
+    <div class="callout">
+      <h3>À court terme</h3>
+      <p>Obtenir le BTS SIO et trouver un contrat étudiant pour gagner en expérience professionnelle. <span class="todo">À préciser.</span></p>
+      <h3>À plus long terme</h3>
+      <p><span class="todo">Évoluer vers un poste de développeur full-stack ou de concepteur d'applications.</span></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html">Yobau<span>.</span></a>
+        <p>Étudiant en BTS SIO option SLAM au lycée La Tournelle, à La Garenne-Colombes. Portfolio de l'épreuve E5, session 2027.</p>
+        <div class="socials">
+          <a class="social" href="https://www.linkedin.com/in/yobau-doguie-4342543a0" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a class="social" href="https://github.com/YobauD" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-8-2"/></svg></a>
+          <a class="social" href="contact.html" aria-label="Formulaire de contact"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h2>Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille technologique</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Épreuve E5</h2>
+        <ul class="footer-links">
+          <li><a href="e5.html">Présentation</a></li>
+          <li><a href="e5.html#tableau">Tableau de synthèse</a></li>
+          <li><a href="e5.html#documentation">Documentation</a></li>
+          <li><a href="certification.html">Certification</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Yobau Doguie. Tous droits réservés.</span>
+      <span>BTS Services informatiques aux organisations</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
