@@ -52,9 +52,9 @@ Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) 
 
 ## Mise en ligne sur GitHub Pages
 
-1. Créez un dépôt (par exemple `portfolio`) et envoyez-y le contenu du dossier.
+1. Le code est dans le dépôt `YobauD/PorfolioE5`.
 2. Settings > Pages > Source : branche `main`, dossier `/root`.
-3. L'adresse `https://yobaud.github.io/portfolio/` est à reporter sur le tableau de synthèse officiel.
+3. L'adresse `https://yobaud.github.io/PorfolioE5/` est à reporter sur le tableau de synthèse officiel.
 
 ## Points techniques à expliquer à l'oral
 
