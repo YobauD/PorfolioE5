@@ -1,41 +1,15 @@
-Déposez ici vos documents PDF avec exactement ces noms (ou modifiez les liens dans les pages HTML).
+Contenu du dossier docs/
 
-Général
-  tableau-synthese-e5.pdf          (modèle officiel rempli, annexe de la circulaire nationale)
+consignes/   Feuilles de consigne des projets (déjà en place)
+  consigne-madsi.pdf
+  consigne-fondation-mallet.pdf
+  consigne-mairie-versailles-glpi.pdf
+  consigne-mairie-versailles-missions-6-7.pdf
 
-Veille technologique
-  veille-note-synthese.pdf
-
-Projet MADSI (interconnexion de trois sites)
-  madsi-schema.pdf
-  madsi-adressage.pdf
-  madsi-commandes.pdf
-  madsi-recette.pdf
-  madsi-rapport.pdf
-
-Fondation Mallet
-  mallet-audit.pdf
-  mallet-ad-gpo.pdf
-  mallet-nextcloud.pdf
-  mallet-recette.pdf
-
-Mairie de Versailles, GLPI
-  glpi-rapport.pdf
-  glpi-guide.pdf
-
-Mairie de Versailles, missions 6 et 7
-  glpi-agent.pdf
-  glpi-ldap.pdf
-  glpi-rapport-parc.pdf
-
-Ticket Tournelle
-  ticket-tournelle-doc.pdf
-  ticket-tournelle-recette.pdf
-
-Certifications (sous-dossier certifications/)
+À déposer vous-même, avec exactement ces noms (ou modifiez les liens dans les pages HTML) :
+  tableau-synthese-e5.pdf          (modèle officiel rempli, lien sur la page E5)
+  veille-note-synthese.pdf         (note de synthèse, lien sur la page Veille)
   certifications/pix.pdf
   certifications/cisco-itn.pdf
   certifications/secnumacademie.pdf
   certifications/cnil-rgpd.pdf
-
-Rappel : déposez vos propres rapports, pas les sujets fournis par le lycée.
