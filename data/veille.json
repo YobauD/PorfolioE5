@@ -245,6 +245,54 @@
       "date": "2026-12-04T14:06:51Z",
       "lang": "en",
       "theme": "general"
+    },
+    {
+      "title": "Alice & Bob Estimates 22,593 Qubits to Break RSA-2048",
+      "link": "https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/",
+      "source": "The Quantum Insider",
+      "date": "2026-10-29T12:00:00Z",
+      "lang": "en",
+      "theme": "general"
+    },
+    {
+      "title": "NIST IR 8547 Final: Post-Quantum Deadlines Become Vendor Requirements",
+      "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ir8547-pqc-transition-20261030-csa-st/",
+      "source": "Cloud Security Alliance",
+      "date": "2026-10-30T12:00:00Z",
+      "lang": "en",
+      "theme": "general"
+    },
+    {
+      "title": "Face à la menace quantique, l'ANSSI renforce ses exigences de certification",
+      "link": "https://www.clubic.com/actualite-617680-face-a-la-menace-quantique-l-anssi-renforce-ses-exigences-de-certification.html",
+      "source": "Clubic",
+      "date": "2026-06-19T06:39:00Z",
+      "lang": "fr",
+      "theme": "general"
+    },
+    {
+      "title": "New findings shorten the road to cryptographically relevant quantum computers",
+      "link": "https://physicsworld.com/a/new-findings-shorten-the-road-to-cryptographically-relevant-quantum-computers/",
+      "source": "Physics World",
+      "date": "2026-05-26T12:00:00Z",
+      "lang": "en",
+      "theme": "general"
+    },
+    {
+      "title": "Cryptographie post-quantique, les travaux de l'ANSSI",
+      "link": "https://cyber.gouv.fr/actualites/cryptographie-post-quantique-les-travaux-de-lanssi/",
+      "source": "ANSSI",
+      "date": "2025-10-08T12:00:00Z",
+      "lang": "fr",
+      "theme": "general"
+    },
+    {
+      "title": "Google Researcher Lowers Quantum Bar to Crack RSA Encryption",
+      "link": "https://thequantuminsider.com/2025/05/24/google-researcher-lowers-quantum-bar-to-crack-rsa-encryption/",
+      "source": "The Quantum Insider",
+      "date": "2025-05-24T12:00:00Z",
+      "lang": "en",
+      "theme": "general"
     }
   ]
 }

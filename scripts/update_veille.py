@@ -24,18 +24,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "data" / "veille.json"
-MAX_ITEMS = 30          # nombre d'articles conservés
+MAX_PER_LANG = {"fr": 15, "en": 15}   # articles conservés par langue, pour garder du français
 TIMEOUT = 20            # secondes par flux
 
 FEEDS = [
     # (langue, requête Google News)
-    ("fr", '"chiffrement RSA" OR "RSA-2048" OR "cryptographie post-quantique" OR "menace quantique" chiffrement'),
+    ("fr", '"chiffrement RSA" OR "RSA-2048" OR "cryptographie post-quantique" OR "post-quantique" OR "menace quantique"'),
     ("en", '"RSA encryption" OR "RSA-2048" OR "post-quantum cryptography" OR "Shor\'s algorithm"'),
 ]
 
 # Un article est retenu si son titre contient l'un de ces motifs...
 KEEP = re.compile(
     r"\bRSA\b|RSA-?\d{3,4}|post-?quanti|quantum[- ]safe|quantum[- ]resist|"
+    r"menace quantique|ordinateurs? quantiques?|quantum computers?|"
     r"\bPQC\b|ML-KEM|ML-DSA|algorithme de Shor|Shor'?s algorithm|"
     r"chiffrement|cryptograph|encryption|factori[sz]",
     re.IGNORECASE,
@@ -43,15 +44,19 @@ KEEP = re.compile(
 # ... et ne contient aucun de ceux-ci (RSA = aussi l'Afrique du Sud, une marque, un salon)
 DROP = re.compile(
     r"rugby|cricket|springbok|football|soccer|south africa|afrique du sud|"
-    r"RSA Conference|RSAC\b|insurance|assurance|revenu de solidarit",
+    r"RSA Conference|RSAC\b|insurance|assurance|revenu de solidarit|"
+    # actualité des cryptomonnaies et de la bourse : hors sujet pour cette veille
+    r"bitcoin|ethereum|hyperliquid|blockchain|cryptomonnaie|cryptocurrenc|\btoken|"
+    r"prediction market|Seeking Alpha|StreetInsider|CryptoRank|Cryptonews|CryptoSlate|Crypto Briefing",
     re.IGNORECASE,
 )
 
 THEMES = [
     # L'ordre compte : le premier thème qui correspond est retenu
-    ("normes", re.compile(r"NIST|ANSSI|ENISA|norme|standard|réglement|regulat|calendrier|deadline|"
-                          r"deprecat|migration|transition|certification|ML-KEM|ML-DSA|FIPS", re.IGNORECASE)),
-    ("quantique", re.compile(r"quanti|qubit|Shor", re.IGNORECASE)),
+    ("normes", re.compile(r"NIST|ANSSI|ENISA|\bNSA\b|CISA|government|gouvernement|guidance|advisory|"
+                          r"recommand|norme|standard|réglement|regulat|calendrier|deadline|deprecat|"
+                          r"migration|transition|certification|ML-KEM|ML-DSA|FIPS", re.IGNORECASE)),
+    ("quantique", re.compile(r"quanti|quantum|qubit|Shor", re.IGNORECASE)),
     ("attaques", re.compile(r"faille|vulnérab|vulnerab|attaque|attack|cass|crack|break|breach|"
                             r"CVE|exploit|fuite|leak", re.IGNORECASE)),
 ]
@@ -142,8 +147,17 @@ def main() -> int:
 
     merged = {}
     for item in fresh + previous.get("items", []):   # les nouveaux d'abord
+        # les règles s'appliquent aussi aux articles déjà enregistrés
+        if not KEEP.search(item["title"]) or DROP.search(item["title"] + " " + item.get("source", "")):
+            continue
+        item["theme"] = theme_of(item["title"])
         merged.setdefault(key(item), item)
-    items = sorted(merged.values(), key=lambda i: i["date"], reverse=True)[:MAX_ITEMS]
+
+    items = []
+    for lang, limit in MAX_PER_LANG.items():
+        same_lang = [i for i in merged.values() if i.get("lang") == lang]
+        items += sorted(same_lang, key=lambda i: i["date"], reverse=True)[:limit]
+    items.sort(key=lambda i: i["date"], reverse=True)
 
     # La date est réécrite à chaque passage, même sans nouvel article : la page affiche ainsi
     # la dernière vérification, et ce commit quotidien garde le dépôt actif (GitHub suspend
