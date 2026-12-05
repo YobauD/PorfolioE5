@@ -22,7 +22,7 @@ portfolio-e5/
 ├── data/veille.json     Articles de veille, réécrit chaque jour par GitHub Actions
 ├── scripts/update_veille.py  Script de mise à jour du fil (Python, sans dépendance)
 ├── .github/workflows/veille.yml  Tâche planifiée quotidienne
-└── docs/                 consignes/ (feuilles de consigne des projets), tableau de synthèse, attestations
+└── docs/                 consignes/ (documents des projets), tableau de synthèse, attestations
 ```
 
 ## Charte graphique
@@ -45,7 +45,7 @@ Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) 
 2. Nom, formation, expériences, LinkedIn et GitHub sont déjà remplis. Aucune adresse email n'est affichée sur le site (choix volontaire).
    Astuce VS Code : Ctrl + Maj + H (rechercher et remplacer dans tous les fichiers).
 3. Pas de photo : un cercle violet avec les initiales « YD » (classe `.monogram`). Pour ajouter une photo, remplacez `<span class="monogram">` par une balise `<img>`.
-4. Les feuilles de consigne des projets sont dans `docs/consignes/`. Les autres PDF à déposer sont listés dans `docs/LISEZ-MOI.txt`.
+4. Les documents des projets sont dans `docs/consignes/`. Les autres PDF à déposer sont listés dans `docs/LISEZ-MOI.txt`.
 5. Statut des certifications : dans `certification.html`, remplacez `status--todo` par `status--done` (Obtenue) ou `status--progress` (En cours) et adaptez le texte.
 
 ## Formulaire de contact

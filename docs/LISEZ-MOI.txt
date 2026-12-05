@@ -1,6 +1,6 @@
 Contenu du dossier docs/
 
-consignes/   Feuilles de consigne des projets (déjà en place)
+consignes/   Documents des projets (déjà en place)
   consigne-madsi.pdf
   consigne-fondation-mallet.pdf
   consigne-mairie-versailles-glpi.pdf
