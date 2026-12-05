@@ -1419,3 +1419,27 @@ h1, h2, h3, h4 {
 
 /* Un élément masqué par l'attribut hidden le reste, quelle que soit sa classe */
 [hidden] { display: none !important; }
+
+/* ---------- 19. Tableau de synthèse officiel ---------- */
+.synth-table thead th:first-child small { display: block; margin-top: 2px; font-weight: 500; color: var(--muted); }
+.synth-details { margin: 6px 0 0; padding: 0; list-style: none; }
+.synth-details li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--text);
+}
+.synth-details li + li { margin-top: 3px; }
+.synth-details li::before { content: "–"; position: absolute; left: 0; color: var(--violet); font-weight: 700; }
+.synth-table th[scope="row"] { min-width: 320px; max-width: 440px; }
+.synth-table td.period { line-height: 1.4; }
+.synth-count {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--lilac);
+  color: var(--violet-strong);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
