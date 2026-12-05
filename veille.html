@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Veille technologique | Yobau Doguie</title>
-  <meta name="description" content="Veille technologique : les passkeys et la fin des mots de passe (FIDO2, WebAuthn).">
+  <meta name="description" content="Veille technologique : le chiffrement RSA face à l'informatique quantique, avec un fil d'actualité mis à jour chaque jour.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,27 +46,27 @@
 <section class="page-hero">
   <div class="container">
     <span class="badge">Veille technologique</span>
-    <h1><span class="gradient-text">La fin des mots de passe</span></h1>
-    <p>Mon sujet de veille : les passkeys, ou clés d'accès, une connexion sans mot de passe fondée sur les standards FIDO2 et WebAuthn.</p>
+    <h1><span class="gradient-text">Le chiffrement RSA</span></h1>
+    <p>Mon sujet de veille : l'algorithme qui protège une grande partie d'Internet, et la menace que l'ordinateur quantique fait peser sur lui.</p>
   </div>
 </section>
 
 <section class="section section--tight">
   <div class="container">
     <article class="card veille-main">
-      <div class="veille-title"><span class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></svg></span><h2>Les passkeys</h2></div>
-      <p class="lead">Une passkey remplace le mot de passe par une paire de clés cryptographiques. L'utilisateur se connecte avec son empreinte, son visage ou le code de son appareil, et il n'a plus aucun secret à retenir ni à se faire voler.</p>
+      <div class="veille-title"><span class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></svg></span><h2>RSA en bref</h2></div>
+      <p class="lead">Créé en 1977 par Rivest, Shamir et Adleman, RSA est un algorithme de chiffrement asymétrique : une clé publique sert à chiffrer ou à vérifier une signature, une clé privée sert à déchiffrer ou à signer. Sa sécurité repose sur un fait simple : multiplier deux grands nombres premiers est facile, retrouver ces deux nombres à partir du résultat est extrêmement long.</p>
       <h3>Pourquoi ce sujet</h3>
-      <p>En première année, j'ai relié GLPI et Nextcloud à l'Active Directory pour que chacun n'ait qu'un seul mot de passe. Les passkeys vont plus loin : elles suppriment le mot de passe lui-même. En tant que développeur SLAM, c'est une fonctionnalité que je pourrai intégrer dans mes propres applications web.</p>
+      <p>RSA est présent dans mes projets sans être visible : dans le certificat HTTPS d'un site, dans les clés SSH qui servent à administrer un serveur Ubuntu, dans la signature des mises à jour. Or l'informatique quantique menace directement ce type de chiffrement, et les autorités ont déjà fixé des échéances. Comprendre RSA, c'est comprendre ce qui devra changer dans les applications que je développerai.</p>
       <div class="callout">
         <h3>Qu'est-ce que cette veille m'apporte ?</h3>
-        <p>Elle m'oblige à comprendre la cryptographie à clé publique en pratique et à suivre un standard qui évolue vite. J'apprends aussi à croiser les sources : chiffres de l'industrie, avis des autorités françaises et retours d'éditeurs.</p>
+        <p>Elle relie les mathématiques vues en cours (nombres premiers, calcul modulo) à des usages concrets. Elle m'apprend aussi à lire les annonces spectaculaires avec recul : une estimation de chercheurs n'est pas une attaque réussie.</p>
         <h3>À quoi cela sert-il pour une entreprise ?</h3>
-        <p>Je peux conseiller une organisation sur une méthode de connexion qui résiste à l'hameçonnage, réduit les demandes de réinitialisation de mot de passe au helpdesk et respecte les recommandations de la CNIL.</p>
+        <p>Je peux aider une organisation à repérer où elle utilise RSA (certificats, VPN, signatures), à suivre les calendriers de l'ANSSI et du NIST, et à préparer sa migration vers la cryptographie post-quantique.</p>
       </div>
       <div class="hero-actions">
-        <a class="btn btn--primary" href="docs/veille-note-synthese.pdf" download><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Note de synthèse (PDF)</a>
-        <a class="btn btn--light" href="e5.html#tableau">Voir dans le tableau E5</a>
+        <a class="btn btn--primary" href="#fil"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg> Voir le fil d'actualité</a>
+        <a class="btn btn--light" href="docs/veille-note-synthese.pdf"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Note de synthèse (PDF)</a>
       </div>
     </article>
   </div>
@@ -75,92 +75,135 @@
 <section class="section section--white">
   <div class="container">
     <div class="section-head">
-      <h2>Comment fonctionne une passkey</h2>
-      <p>Quatre étapes, de l'inscription à la connexion.</p>
+      <h2>Comment fonctionne RSA</h2>
+      <p>Quatre étapes, de la fabrication des clés au déchiffrement.</p>
     </div>
     <ol class="grid-4 steps"><li class="card step-card">
   <span class="step-num">1</span>
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></svg></div>
-  <h3>Création</h3>
-  <p>Au moment de l'inscription, l'appareil génère une paire de clés propre au site. Seule la clé publique est envoyée au serveur.</p>
+  <h3>Fabriquer les clés</h3>
+  <p>On choisit deux grands nombres premiers p et q, gardés secrets, et on calcule n = p × q. Le nombre n, lui, est public.</p>
 </li><li class="card step-card">
   <span class="step-num">2</span>
-  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg></div>
-  <h3>Stockage</h3>
-  <p>La clé privée reste sur l'appareil ou dans le gestionnaire de mots de passe, protégée par l'empreinte, le visage ou un code.</p>
+  <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+  <h3>Clé publique, clé privée</h3>
+  <p>On choisit un exposant e (souvent 65 537) puis on calcule d, son inverse modulo (p − 1)(q − 1). La clé publique est (e, n), la clé privée (d, n).</p>
 </li><li class="card step-card">
   <span class="step-num">3</span>
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div>
-  <h3>Défi</h3>
-  <p>À la connexion, le serveur envoie un défi aléatoire. L'appareil le signe avec la clé privée, après vérification locale de l'utilisateur.</p>
+  <h3>Chiffrer</h3>
+  <p>N'importe qui peut chiffrer un message m avec la clé publique : c = m<sup>e</sup> mod n. Seul le chiffré c circule sur le réseau.</p>
 </li><li class="card step-card">
   <span class="step-num">4</span>
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
-  <h3>Vérification</h3>
-  <p>Le serveur vérifie la signature avec la clé publique. Aucun secret ne circule et la clé est liée au domaine : un faux site ne peut rien en tirer.</p>
+  <h3>Déchiffrer</h3>
+  <p>Le détenteur de la clé privée retrouve le message : m = c<sup>d</sup> mod n. Pour calculer d sans la connaître, il faudrait factoriser n.</p>
 </li></ol>
   </div>
 </section>
 
-<div class="container">
-  <div class="band band--flat">
-    <svg class="band-squiggle" viewBox="0 0 1200 400" fill="none" aria-hidden="true"><path d="M20 360 C 140 220 240 90 300 120 C 360 150 250 330 320 340 C 390 350 520 40 600 60 C 680 80 560 330 640 340 C 720 350 840 60 920 80 C 1000 100 900 320 980 330 C 1060 340 1140 200 1190 140" stroke="currentColor" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="band-grid">
-      <div><span class="stat-value">7 Md</span><span class="stat-label">passkeys en service selon la FIDO Alliance (octobre 2026)</span></div>
-      <div><span class="stat-value">1 sur 3</span><span class="stat-label">connexions réussies passe désormais par une passkey</span></div>
-      <div><span class="stat-value">98 %</span><span class="stat-label">de connexions réussies par passkey chez Microsoft, contre 32 % par mot de passe</span></div>
-      <div><span class="stat-value">42 %</span><span class="stat-label">seulement des comptes éligibles en ont activé une</span></div>
-    </div>
-  </div>
-</div>
-
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <h2>Fil de veille</h2>
-      <p>Les actualités marquantes, de la plus ancienne à la plus récente, avec mon analyse.</p>
+      <h2>Essayer RSA avec de petits nombres</h2>
+      <p>Changez les valeurs : les clés et le message chiffré se recalculent aussitôt. En réalité, p et q comptent chacun plus de 300 chiffres.</p>
+    </div>
+    <div class="card rsa-demo">
+      <form id="rsa-form" class="rsa-form" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="rsa-p">Nombre premier p</label><input id="rsa-p" name="rsa-p" inputmode="numeric" value="61"></div>
+          <div class="field"><label for="rsa-q">Nombre premier q</label><input id="rsa-q" name="rsa-q" inputmode="numeric" value="53"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="rsa-e">Exposant public e</label><input id="rsa-e" name="rsa-e" inputmode="numeric" value="17"></div>
+          <div class="field"><label for="rsa-m">Message m (un nombre)</label><input id="rsa-m" name="rsa-m" inputmode="numeric" value="65"></div>
+        </div>
+        <p class="field-error" id="rsa-error" role="alert"></p>
+      </form>
+      <dl class="rsa-out" id="rsa-out" aria-live="polite">
+        <div><dt>Module n = p × q</dt><dd id="r-n"></dd></div>
+        <div><dt>φ(n) = (p − 1)(q − 1)</dt><dd id="r-phi"></dd></div>
+        <div class="rsa-key"><dt>Clé publique</dt><dd id="r-pub"></dd></div>
+        <div class="rsa-key rsa-key--private"><dt>Clé privée</dt><dd id="r-priv"></dd></div>
+        <div><dt>Message chiffré c</dt><dd id="r-c"></dd></div>
+        <div class="rsa-result"><dt>Message déchiffré</dt><dd id="r-m"></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head">
+      <h2>Articles clés analysés</h2>
+      <p>Les actualités qui ont marqué mon sujet, de la plus ancienne à la plus récente, avec mon analyse.</p>
     </div>
     <ol class="timeline"><li class="tl-item">
   <article class="card news-card">
-    <span class="date-pill">20 mars 2025</span>
-    <h3>La CNIL publie sa recommandation sur l'authentification multifacteur</h3>
-    <p>Adoptée le 20 mars et publiée le 1er avril 2025, elle s'adresse aux professionnels de tous secteurs et aux fournisseurs de solutions MFA.</p>
-    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Le cadre français pousse vers des méthodes plus robustes que le seul mot de passe : un argument à citer face à un client.</p>
-    <a class="source-link" href="https://www.cnil.fr/fr/recommandation-mfa" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : CNIL</a>
+    <span class="date-pill">21 mai 2025</span>
+    <h3>Google divise par 20 le coût estimé pour casser RSA-2048</h3>
+    <p>Craig Gidney (Google Quantum AI) estime qu'un ordinateur quantique de moins d'un million de qubits bruités pourrait factoriser une clé RSA de 2 048 bits en moins d'une semaine. L'estimation de 2019 était de 20 millions de qubits.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> La menace progresse autant grâce aux algorithmes qu'au matériel : un sujet à suivre en continu, pas une seule fois.</p>
+    <a class="source-link" href="https://blog.google/security/tracking-cost-of-quantum-factori/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Google</a>
   </article>
 </li><li class="tl-item">
   <article class="card news-card">
-    <span class="date-pill">1er mai 2025</span>
-    <h3>Microsoft supprime le mot de passe des nouveaux comptes</h3>
-    <p>Les nouveaux comptes Microsoft sont désormais sans mot de passe par défaut. Selon Microsoft, 98 % des connexions par passkey aboutissent, contre 32 % avec un mot de passe.</p>
-    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Quand un éditeur de cette taille change son comportement par défaut, les utilisateurs de mes futurs clients y seront habitués.</p>
-    <a class="source-link" href="https://www.microsoft.com/security/blog/2025/05/01/pushing-passkeys-forward-microsofts-latest-updates-for-simpler-safer-sign-ins" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Microsoft Security Blog</a>
+    <span class="date-pill">8 octobre 2025</span>
+    <h3>L'ANSSI juge la transition post-quantique non optionnelle</h3>
+    <p>L'agence présente ses travaux et une foire aux questions. Elle demande aux organisations d'intégrer la menace quantique à leur analyse de risque et de ne plus acheter de produits sans cryptographie post-quantique à partir de 2030.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Pour une organisation française, c'est la référence à citer en premier.</p>
+    <a class="source-link" href="https://cyber.gouv.fr/actualites/cryptographie-post-quantique-les-travaux-de-lanssi/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : ANSSI</a>
   </article>
 </li><li class="tl-item">
   <article class="card news-card">
-    <span class="date-pill">Décembre 2025</span>
-    <h3>L'ANSSI émet une réserve sur la biométrie des smartphones</h3>
-    <p>Dans un rapport sur les capacités d'intrusion commerciales, l'ANSSI conseille de déverrouiller son téléphone avec un code à six chiffres plutôt que par biométrie.</p>
-    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Un point de vigilance utile : la sécurité d'une passkey dépend aussi de la façon dont l'appareil est déverrouillé.</p>
-    <a class="source-link" href="https://www.biometricupdate.com/202512/anssi-advices-replacing-mobile-device-biometrics-with-6-digit-password" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Biometric Update</a>
+    <span class="date-pill">26 mai 2026</span>
+    <h3>Les estimations passent sous les 100 000 qubits</h3>
+    <p>Physics World fait le point : le seuil est tombé à 100 000 qubits en février 2026, puis à 10 000 avec l'architecture d'Oratomic. Mais avec 10 000 qubits, casser RSA-2048 prendrait 120 ans ; avec 100 000, environ 97 jours.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Il faut toujours lire ensemble le nombre de qubits et le temps de calcul : un chiffre seul peut tromper.</p>
+    <a class="source-link" href="https://physicsworld.com/a/new-findings-shorten-the-road-to-cryptographically-relevant-quantum-computers/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Physics World</a>
   </article>
 </li><li class="tl-item">
   <article class="card news-card">
-    <span class="date-pill">7 mai 2026</span>
-    <h3>Journée mondiale des passkeys : 5 milliards en service</h3>
-    <p>La FIDO Alliance estime à 5 milliards le nombre de passkeys utilisées. Son rapport State of Passkeys 2026 indique que 90 % des consommateurs les connaissent et que 75 % en ont activé sur au moins un compte.</p>
-    <p class="takeaway"><strong>Ce que j'en retiens :</strong> La notoriété n'est plus un frein : le sujet passe de la curiosité technique au besoin concret.</p>
-    <a class="source-link" href="https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : FIDO Alliance</a>
+    <span class="date-pill">19 juin 2026</span>
+    <h3>L'ANSSI fixe deux échéances : 2027 et 2030</h3>
+    <p>À partir de 2027, l'ANSSI ne certifie plus les produits de sécurité sans cryptographie post-quantique. En 2030, les achats des administrations et des entreprises devront être résistants au quantique. En cause : le scénario « récolter maintenant, déchiffrer plus tard ».</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Des données volées aujourd'hui, chiffrées en RSA, pourront être lues demain : la menace concerne déjà les données à longue durée de vie.</p>
+    <a class="source-link" href="https://www.clubic.com/actualite-617680-face-a-la-menace-quantique-l-anssi-renforce-ses-exigences-de-certification.html" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Clubic</a>
+  </article>
+</li><li class="tl-item">
+  <article class="card news-card">
+    <span class="date-pill">27 octobre 2026</span>
+    <h3>Le NIST publie la version finale de son calendrier</h3>
+    <p>Le rapport NIST IR 8547 déprécie après 2030 tous les algorithmes à clé publique vulnérables au quantique, RSA compris, quelle que soit la taille de la clé, et les interdit après 2035 dans les normes du NIST.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> Passer de RSA-2048 à RSA-3072 ne suffit plus : il faut prévoir un changement d'algorithme.</p>
+    <a class="source-link" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ir8547-pqc-transition-20261030-csa-st/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : Cloud Security Alliance</a>
   </article>
 </li><li class="tl-item tl-item--now">
   <article class="card news-card">
-    <span class="date-pill">30 octobre 2026</span>
-    <h3>Passkey Index 2026 : plus d'une connexion sur trois</h3>
-    <p>La FIDO Alliance compte 7 milliards de passkeys. Plus d'un tiers des connexions réussies passent par une passkey, mais seuls 42 % des comptes éligibles en ont activé une.</p>
-    <p class="takeaway"><strong>Ce que j'en retiens :</strong> L'écart entre comptes compatibles et comptes équipés montre que l'ergonomie de l'inscription reste le vrai enjeu pour un développeur.</p>
-    <a class="source-link" href="https://fidoalliance.org/biometric-update-fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : FIDO Alliance</a>
+    <span class="date-pill">29 octobre 2026</span>
+    <h3>Alice & Bob : 22 593 qubits pour RSA-2048</h3>
+    <p>La start-up française estime qu'avec ses qubits « chats », 22 593 qubits physiques et 3,14 jours suffiraient pour casser RSA-2048, soit 40 fois moins de qubits que l'estimation de Google en 2025.</p>
+    <p class="takeaway"><strong>Ce que j'en retiens :</strong> La recherche française est en pointe. Cela reste une estimation théorique, pas une attaque réussie.</p>
+    <a class="source-link" href="https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048/" target="_blank" rel="noopener"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Source : The Quantum Insider</a>
   </article>
 </li></ol>
+  </div>
+</section>
+
+<section class="section" id="fil">
+  <div class="container">
+    <div class="section-head">
+      <h2>Fil d'actualité automatique</h2>
+      <p>Les derniers articles sur RSA et la cryptographie post-quantique, récupérés chaque matin sans intervention de ma part.</p>
+    </div>
+    <p class="feed-status" id="feed-status" role="status">Chargement des articles…</p>
+    <div class="filters" role="group" aria-label="Filtrer les articles par thème"><button class="filter" type="button" data-theme-filter="all" aria-pressed="true">Tous</button><button class="filter" type="button" data-theme-filter="quantique" aria-pressed="false">Informatique quantique</button><button class="filter" type="button" data-theme-filter="normes" aria-pressed="false">Normes et réglementation</button><button class="filter" type="button" data-theme-filter="attaques" aria-pressed="false">Failles et attaques</button></div>
+    <div class="feed" id="feed"></div>
+    <p class="center mt-40"><button class="btn btn--light" type="button" id="feed-more" hidden>Afficher plus d'articles</button></p>
+    <div class="callout feed-how">
+      <h3>Comment le fil se met à jour</h3>
+      <p>Chaque matin, une tâche GitHub Actions exécute un script Python qui lit les flux RSS de Google News en français et en anglais, garde les titres qui parlent de RSA ou de cryptographie post-quantique, écarte les doublons et les homonymes (RSA désigne aussi l'Afrique du Sud), puis enregistre le résultat dans <code>data/veille.json</code>. Cette page lit ce fichier à chaque visite.</p>
+    </div>
   </div>
 </section>
 
@@ -168,28 +211,28 @@
   <div class="container">
     <div class="section-head">
       <h2>Mes outils de veille</h2>
-      <p>Une veille organisée : des sources automatiques et des sources choisies à la main.</p>
+      <p>Une partie automatique pour ne rien manquer, une partie choisie à la main pour analyser.</p>
     </div>
     <div class="grid-4"><article class="card">
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg></div>
-  <h3>Agrégateur RSS</h3>
-  <p class="issuer">Feedly</p>
-  <p>Flux de la FIDO Alliance, du CERT-FR, de la CNIL et de sites spécialisés, lus chaque semaine.</p>
+  <h3>Fil automatique</h3>
+  <p class="issuer">GitHub Actions et Google News</p>
+  <p>Chaque matin, un script Python lit Google News en français et en anglais, garde les articles sur RSA et met à jour cette page.</p>
 </article><article class="card">
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
-  <h3>Alertes automatiques</h3>
-  <p class="issuer">Google Alerts</p>
-  <p>Mots-clés suivis : « passkey », « WebAuthn », « authentification sans mot de passe ».</p>
+  <h3>Agrégateur</h3>
+  <p class="issuer">Feedly</p>
+  <p>Flux de l'ANSSI, du CERT-FR et de sites spécialisés comme The Quantum Insider, lus chaque semaine.</p>
 </article><article class="card">
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></div>
   <h3>Sources officielles</h3>
-  <p class="issuer">ANSSI, CNIL, CERT-FR</p>
-  <p>Guides, recommandations et alertes de sécurité des autorités françaises.</p>
+  <p class="issuer">ANSSI, NIST, ENISA</p>
+  <p>Calendriers de migration, recommandations et normes de la cryptographie post-quantique.</p>
 </article><article class="card">
   <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
   <h3>Réseau professionnel</h3>
   <p class="issuer">LinkedIn</p>
-  <p>Comptes de la FIDO Alliance, de l'ANSSI et de développeurs spécialisés en identité numérique.</p>
+  <p>Chercheurs en cryptographie, ANSSI et entreprises du quantique comme Alice & Bob.</p>
 </article></div>
   </div>
 </section>
@@ -199,16 +242,18 @@
     <div>
       <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
       <h2 style="font-size:clamp(2rem,4vw,2.6rem);letter-spacing:-0.035em">Mon bilan</h2>
-      <p style="margin-top:14px;font-size:1.1rem">Les passkeys sont passées du statut d'expérimentation à celui d'usage courant, mais le mot de passe ne disparaîtra pas du jour au lendemain.</p>
+      <p style="margin-top:14px;font-size:1.1rem">RSA reste sûr face aux ordinateurs d'aujourd'hui, mais sa fin est programmée : l'ANSSI et le NIST ont fixé des échéances entre 2027 et 2035.</p>
     </div>
     <div class="callout">
       <h3>Les limites à garder en tête</h3>
-      <p>Beaucoup de comptes compatibles n'ont toujours pas de passkey, et la sécurité dépend du verrouillage de l'appareil. Une application doit donc prévoir une méthode de secours sûre.</p>
+      <p>Toutes les annonces sur le cassage de RSA-2048 sont des estimations théoriques. Aucune clé RSA-2048 n'a été cassée par un ordinateur quantique, et les machines actuelles en sont encore loin.</p>
       <h3>Dans mes projets</h3>
-      <p>Prochaine étape : ajouter une connexion par passkey à Ticket Tournelle avec l'API WebAuthn du navigateur et une bibliothèque PHP côté serveur.</p>
+      <p>Pour une application comme Ticket'Tournelle, cela veut dire : savoir où RSA intervient (certificat HTTPS, clés SSH du serveur), utiliser des bibliothèques à jour et pouvoir changer d'algorithme sans réécrire l'application, par exemple vers ML-KEM, la nouvelle norme post-quantique du NIST.</p>
     </div>
   </div>
 </section>
+
+<script src="assets/js/veille.js" defer></script>
 </main>
 <footer class="site-footer">
   <div class="container">

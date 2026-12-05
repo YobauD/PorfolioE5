@@ -10,14 +10,18 @@ portfolio-e5/
 ├── index.html            Accueil : hero, chiffres clés, compétences, projets à la une
 ├── a-propos.html         Profil, frise de formation, expériences, outils, ambitions
 ├── projets.html          Grille filtrable par compétence + fiches détaillées (<dialog>)
-├── veille.html         Veille technologique : sujet, fonctionnement, chiffres clés, fil d'actualité sourcé, outils, bilan
+├── veille.html         Veille technologique RSA : fonctionnement, démo interactive, articles analysés, fil automatique
 ├── e5.html               Épreuve E5 : 6 compétences, tableau de synthèse (#tableau), documentation (#documentation)
 ├── certification.html    Certifications (sous-menu E5)
 ├── contact.html          Formulaire validé en JS (Formspree ou mailto) + liens pro
 ├── assets/
 │   ├── css/style.css     Toute la mise en forme (variables en haut du fichier)
 │   ├── js/main.js        Menu mobile, menu déroulant E5, filtres, fiches, formulaire
+│   ├── js/veille.js      Fil d'actualité (lit data/veille.json) et démonstration RSA
 │   └── img/              favicon.svg
+├── data/veille.json     Articles de veille, réécrit chaque jour par GitHub Actions
+├── scripts/update_veille.py  Script de mise à jour du fil (Python, sans dépendance)
+├── .github/workflows/veille.yml  Tâche planifiée quotidienne
 └── docs/                 Vos PDF : rapports, tableau de synthèse, attestations (le CV n'est volontairement pas publié)
 ```
 
@@ -63,3 +67,11 @@ Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) 
 - **Filtres** : chaque carte porte un attribut `data-comp` ; le script masque celles qui ne contiennent pas la compétence choisie.
 - **Responsive** : CSS Grid et Flexbox, trois points de rupture (1080, 960 et 680 px).
 - **Accessibilité** : lien d'évitement, focus visible, contrastes AA, `prefers-reduced-motion` respecté.
+
+## Veille automatique (chiffrement RSA)
+
+- Chaque matin, la tâche **Mise à jour de la veille** (onglet Actions du dépôt) lance `scripts/update_veille.py`.
+- Le script lit Google News en français et en anglais, garde les titres sur RSA et la cryptographie post-quantique, retire les doublons et les homonymes, puis réécrit `data/veille.json` (30 articles au plus).
+- La page `veille.html` lit ce fichier à chaque visite : rien à modifier à la main.
+- Lancer une mise à jour tout de suite : Actions > Mise à jour de la veille > Run workflow.
+- Ouvert directement depuis l'ordinateur (double-clic), le navigateur bloque la lecture du JSON : le fil s'affiche une fois le site sur GitHub Pages.

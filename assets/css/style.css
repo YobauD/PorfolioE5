@@ -1306,3 +1306,116 @@ h1, h2, h3, h4 {
 .band-grid--2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 680px) { .band-grid--2 { grid-template-columns: 1fr; gap: 22px; } }
 .modal:focus-visible { outline: none; }
+
+/* ---------- 18. Veille RSA : démonstration et fil automatique ---------- */
+.step-card p sup { font-size: 0.7em; }
+
+.rsa-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 40px;
+  align-items: start;
+  padding: 40px;
+}
+.rsa-form { display: grid; gap: 20px; }
+.rsa-form .field input { font-size: 1.1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rsa-out {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  transition: opacity 0.2s;
+}
+.rsa-out.is-stale { opacity: 0.35; }
+.rsa-out > div {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--bg);
+}
+.rsa-out dt { font-size: 0.88rem; font-weight: 600; color: var(--muted); }
+.rsa-out dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.rsa-out .rsa-key { background: var(--lilac); }
+.rsa-out .rsa-key dd { color: var(--violet-strong); }
+.rsa-out .rsa-key--private { background: var(--ink); }
+.rsa-out .rsa-key--private dt { color: #9ca3af; }
+.rsa-out .rsa-key--private dd { color: #fff; }
+.rsa-out .rsa-result { background: var(--ok-bg); }
+.rsa-out .rsa-result dd { color: var(--ok); }
+
+.feed-status {
+  margin: -32px 0 24px;
+  text-align: center;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--violet-strong);
+}
+.feed {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.feed-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px;
+  border: 1px solid rgba(229, 231, 235, 0.8);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.feed-card:hover { border-color: var(--violet); transform: translateY(-2px); }
+.feed-card h3 { font-size: 1.05rem; line-height: 1.35; letter-spacing: -0.01em; }
+.feed-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.feed-theme {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.feed-theme--quantique { background: var(--lilac); color: var(--violet-strong); }
+.feed-theme--normes { background: var(--ok-bg); color: var(--ok); }
+.feed-theme--attaques { background: #fdecec; color: #b91c1c; }
+.feed-lang {
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.feed-meta { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
+.feed .empty-state { grid-column: 1 / -1; }
+.feed-how { margin-top: 40px; }
+.feed-how code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.9em;
+}
+
+@media (max-width: 960px) {
+  .rsa-demo { grid-template-columns: 1fr; }
+  .feed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .rsa-demo { padding: 24px; }
+  .rsa-out > div { grid-template-columns: 1fr; gap: 2px; }
+  .feed { grid-template-columns: 1fr; }
+  .feed-status { margin-top: -24px; }
+}
+
+/* Un élément masqué par l'attribut hidden le reste, quelle que soit sa classe */
+[hidden] { display: none !important; }

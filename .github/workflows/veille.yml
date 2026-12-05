@@ -1,0 +1,41 @@
+# Met à jour chaque jour le fil de veille « chiffrement RSA » (data/veille.json).
+# Lancement manuel possible : onglet Actions > Mise à jour de la veille > Run workflow.
+name: Mise à jour de la veille
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # tous les jours à 5 h 23 UTC (6 h 23 à Paris en hiver)
+  workflow_dispatch:
+
+permissions:
+  contents: write          # nécessaire pour enregistrer data/veille.json dans le dépôt
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Récupérer les nouveaux articles
+        run: python scripts/update_veille.py
+
+      - name: Enregistrer le fichier mis à jour
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/veille.json
+          if git diff --staged --quiet; then
+            echo "Rien à enregistrer."
+          else
+            git commit -m "Veille RSA : mise à jour automatique du $(date -u +%d/%m/%Y)"
+            git push
+          fi
