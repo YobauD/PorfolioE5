@@ -1,13 +1,16 @@
 Contenu du dossier docs/
 
-consignes/   Documents des projets (déjà en place)
+consignes/                      Documents des projets
   consigne-madsi.pdf
   consigne-fondation-mallet.pdf
   consigne-mairie-versailles-glpi.pdf
   consigne-mairie-versailles-missions-6-7.pdf
+stage/
+  attestation-stage-1re-annee.pdf   Attestation et évaluation du tuteur
+                                    (date de naissance, adresse et téléphone masqués)
+tableau-synthese-e5.pdf         Tableau de synthèse officiel
 
 À déposer vous-même, avec exactement ces noms (ou modifiez les liens dans les pages HTML) :
-  tableau-synthese-e5.pdf          (modèle officiel rempli, lien sur la page E5)
   veille-note-synthese.pdf         (note de synthèse, lien sur la page Veille)
   certifications/pix.pdf
   certifications/cisco-itn.pdf
