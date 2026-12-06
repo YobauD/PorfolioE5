@@ -1444,3 +1444,5 @@ h1, h2, h3, h4 {
   font-weight: 700;
 }
 .toolbar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+/* Les cases du profil s'adaptent à leur nombre */
+.facts { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
