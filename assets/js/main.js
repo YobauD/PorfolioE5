@@ -218,6 +218,22 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  /* ---------- Vidéo YouTube chargée seulement au clic (aucun cookie avant) ---------- */
+  document.querySelectorAll("[data-youtube]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.youtube;
+      if (!/^[\w-]{11}$/.test(id)) return;
+      const frame = document.createElement("iframe");
+      frame.className = "video-frame";
+      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      frame.title = btn.getAttribute("aria-label") || "Vidéo YouTube";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      frame.allowFullscreen = true;
+      btn.replaceWith(frame);
+      frame.focus();
+    });
+  });
+
   /* ---------- 6. Année du pied de page ---------- */
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
