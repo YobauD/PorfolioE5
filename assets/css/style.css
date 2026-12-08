@@ -1446,3 +1446,46 @@ h1, h2, h3, h4 {
 .toolbar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 /* Les cases du profil s'adaptent à leur nombre */
 .facts { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+/* ---------- 20. Page Stage ---------- */
+.stage-overview { padding: 44px; }
+.stage-overview .veille-title { display: flex; align-items: center; gap: 16px; }
+.stage-overview .veille-title .card-icon { margin-bottom: 0; }
+.stage-overview h2 { font-size: 1.8rem; letter-spacing: -0.03em; }
+.stage-overview > h3 { margin-top: 32px; font-size: 1.2rem; }
+.stage-overview .comp-tags { margin-top: 14px; }
+.stage-overview .callout { margin-top: 32px; }
+
+.stage-doc {
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.stage-doc:hover { border-color: var(--violet); transform: translateY(-3px); }
+.stage-doc-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 20px;
+  font-weight: 700;
+  color: var(--violet-strong);
+}
+
+.eval-card { display: grid; gap: 28px; }
+.eval-block h3 { font-size: 1.05rem; }
+.eval-list { display: grid; gap: 8px; margin-top: 12px; }
+.eval-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+}
+@media (max-width: 680px) {
+  .stage-overview { padding: 26px; }
+  .eval-list li { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
