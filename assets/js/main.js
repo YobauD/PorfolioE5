@@ -9,6 +9,17 @@
    ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
+  /* ---------- Écran d'accueil : un clic le fait disparaître tout de suite ---------- */
+  const splash = document.querySelector(".splash");
+  if (splash && document.documentElement.classList.contains("show-splash")) {
+    splash.addEventListener("click", () => splash.classList.add("is-leaving"));
+    splash.addEventListener("animationend", (e) => {
+      if (e.target === splash) splash.remove();
+    });
+  } else if (splash) {
+    splash.remove();
+  }
+
   /* ---------- 1. Menu mobile ---------- */
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.getElementById("main-nav");
