@@ -80,8 +80,8 @@
   <div class="project-body">
     <p class="project-context">Fondation Mallet, cas d'étude</p>
     <h3>Refonte de l'infrastructure de la Fondation Mallet</h3>
-    <p>Audit de l'existant puis domaine Active Directory sous Windows Server 2025, partages et imprimantes déployés par GPO, cloud privé Nextcloud.</p>
-    <ul class="tags"><li class="tag">Windows Server 2025</li><li class="tag">AD DS</li><li class="tag">GPO</li><li class="tag">Windows 11 Pro</li><li class="tag">Nextcloud</li><li class="tag">LDAP</li></ul>
+    <p>Mise en place d'un domaine Active Directory sous Windows Server 2025, dans une machine virtuelle VMware : AD DS, DHCP, DNS, stratégies de groupe et gestion des utilisateurs selon la méthode AGDLP.</p>
+    <ul class="tags"><li class="tag">VMware Workstation Pro</li><li class="tag">Windows Server 2025</li><li class="tag">AD DS</li><li class="tag">DHCP</li><li class="tag">DNS</li><li class="tag">GPO</li><li class="tag">AGDLP</li></ul>
     <div class="project-foot">
       <span class="comp-count">2 compétences E5</span>
       <button class="btn btn--more" type="button" data-open="modal-mallet">Voir le détail <span class="plus"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></button>
@@ -187,9 +187,9 @@
     <h3>Contexte</h3>
     <p>Après le départ de son prestataire, la Fondation Mallet internalise son informatique. Le serveur sous Windows Server 2012 R2 n'est plus maintenu, les lecteurs réseau sont configurés poste par poste et les imprimantes sont branchées en USB.</p>
     <h3>Ce que j'ai réalisé</h3>
-    <ul class="check-list"><li>Audit de l'existant et présentation des résultats en mini-soutenance</li><li>Installation de Windows Server 2025, du rôle AD DS et création du contrôleur de domaine</li><li>Unités d'organisation par service (Administratif, Pédagogique, Direction), groupes et utilisateurs</li><li>Intégration d'un poste Windows 11 Pro au domaine et tests avec les comptes du domaine</li><li>Lecteurs réseau par service et par utilisateur déployés par GPO, espace « Share » limité à 1 Go</li><li>Serveur d'impression et une imprimante par service déployée par GPO</li><li>Nextcloud sur Debian 12 avec connexion par les identifiants de l'Active Directory (LDAP)</li></ul>
+    <ul class="check-list"><li>Installation et configuration d'une machine virtuelle sous VMware Workstation Pro</li><li>Installation et configuration de Windows Server 2025 : AD DS, DHCP, DNS</li><li>Mise en place des stratégies de groupe (GPO)</li><li>Gestion des utilisateurs et des groupes : unités d'organisation (OU), AGDLP</li><li>Intégration d'un client Windows au domaine</li></ul>
     <h3>Technologies</h3>
-    <ul class="tags"><li class="tag">Windows Server 2025</li><li class="tag">AD DS</li><li class="tag">GPO</li><li class="tag">Windows 11 Pro</li><li class="tag">Nextcloud</li><li class="tag">LDAP</li></ul>
+    <ul class="tags"><li class="tag">VMware Workstation Pro</li><li class="tag">Windows Server 2025</li><li class="tag">AD DS</li><li class="tag">DHCP</li><li class="tag">DNS</li><li class="tag">GPO</li><li class="tag">AGDLP</li></ul>
     <h3>Compétences E5 mobilisées</h3>
     <ul class="comp-tags"><li class="comp-tag">Patrimoine</li><li class="comp-tag">Mode projet</li></ul>
     <h3>Document</h3>
