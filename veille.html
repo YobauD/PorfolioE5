@@ -114,36 +114,6 @@
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <h2>Essayer RSA avec de petits nombres</h2>
-      <p>Changez les valeurs : les clés et le message chiffré se recalculent aussitôt. En réalité, p et q comptent chacun plus de 300 chiffres.</p>
-    </div>
-    <div class="card rsa-demo">
-      <form id="rsa-form" class="rsa-form" novalidate>
-        <div class="form-row">
-          <div class="field"><label for="rsa-p">Nombre premier p</label><input id="rsa-p" name="rsa-p" inputmode="numeric" value="61"></div>
-          <div class="field"><label for="rsa-q">Nombre premier q</label><input id="rsa-q" name="rsa-q" inputmode="numeric" value="53"></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label for="rsa-e">Exposant public e</label><input id="rsa-e" name="rsa-e" inputmode="numeric" value="17"></div>
-          <div class="field"><label for="rsa-m">Message m (un nombre)</label><input id="rsa-m" name="rsa-m" inputmode="numeric" value="65"></div>
-        </div>
-        <p class="field-error" id="rsa-error" role="alert"></p>
-      </form>
-      <dl class="rsa-out" id="rsa-out" aria-live="polite">
-        <div><dt>Module n = p × q</dt><dd id="r-n"></dd></div>
-        <div><dt>φ(n) = (p − 1)(q − 1)</dt><dd id="r-phi"></dd></div>
-        <div class="rsa-key"><dt>Clé publique</dt><dd id="r-pub"></dd></div>
-        <div class="rsa-key rsa-key--private"><dt>Clé privée</dt><dd id="r-priv"></dd></div>
-        <div><dt>Message chiffré c</dt><dd id="r-c"></dd></div>
-        <div class="rsa-result"><dt>Message déchiffré</dt><dd id="r-m"></dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="section section--white">
-  <div class="container">
-    <div class="section-head">
       <h2>Articles clés analysés</h2>
       <p>Les actualités qui ont marqué mon sujet, de la plus ancienne à la plus récente, avec mon analyse.</p>
     </div>
@@ -199,7 +169,7 @@
   </div>
 </section>
 
-<section class="section" id="fil">
+<section class="section section--white" id="fil">
   <div class="container">
     <div class="section-head">
       <h2>Fil d'actualité automatique</h2>
@@ -216,7 +186,7 @@
   </div>
 </section>
 
-<section class="section section--white">
+<section class="section">
   <div class="container">
     <div class="section-head">
       <h2>Mes outils de veille</h2>
@@ -246,7 +216,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section section--white">
   <div class="container split">
     <div>
       <div class="card-icon"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>

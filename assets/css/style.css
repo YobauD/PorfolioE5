@@ -1655,3 +1655,5 @@ html.show-splash .splash.is-leaving { animation-delay: 0s; }
 @keyframes splash-fade { to { opacity: 0; visibility: hidden; } }
 /* Avec l'écran d'accueil, le trait de l'accueil se dessine une fois l'écran parti */
 html.show-splash .hero-squiggle path { animation-delay: 2.1s; }
+/* Fil de veille sur fond blanc : la ligne de mise en page reste lisible */
+.section--white .feed-how code { background: var(--bg); }
