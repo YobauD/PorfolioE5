@@ -8,10 +8,5 @@ consignes/                      Documents des projets
 stage/
   attestation-stage-1re-annee.pdf   Attestation et évaluation du tuteur
                                     (date de naissance, adresse et téléphone masqués)
+  rapport-de-stage-chatbot.pdf      Rapport de stage
 tableau-synthese-e5.pdf         Tableau de synthèse officiel
-
-À déposer vous-même, avec exactement ces noms (ou modifiez les liens dans les pages HTML) :
-  certifications/pix.pdf
-  certifications/cisco-itn.pdf
-  certifications/secnumacademie.pdf
-  certifications/cnil-rgpd.pdf

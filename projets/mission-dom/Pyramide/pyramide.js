@@ -8,7 +8,7 @@ function construirePyramide(){
     nbr_ligne = Number(nbr_ligne)/*je transforma ma valeur en chiffre car de base un input est une chaine de caractère */
     let result = "" /*je crée une variable ou je vais stocker ma pyramide */
     for(let i = 0;i<nbr_ligne;i++){
-        for(let j = 0;j<i;j++){/*je fais une boucle imbriquée afin de faire une pyramide  */
+        for(let j = 0;j<=i;j++){/*je fais une boucle imbriquée afin de faire une pyramide  */
             result+="*" 
         }
        result+="<br>"/*ca me permet de separé ma pyramide en repartant a la ligne   */   

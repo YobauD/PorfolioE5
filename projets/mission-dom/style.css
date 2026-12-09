@@ -1,0 +1,141 @@
+/* Mission DOM : feuille de style commune aux quatre exercices */
+:root {
+  --violet: #6062FF;
+  --violet-fonce: #4B4DE0;
+  --lilas: #EEF0FF;
+  --fond: #F3F4F6;
+  --encre: #111827;
+  --gris: #4B5563;
+  --bord: #E5E7EB;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 20px;
+  background: var(--fond);
+  color: var(--encre);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body > *, main { width: 100%; max-width: 560px; }
+
+header:empty, footer:empty { display: none; }
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+p { margin: 0 0 16px; color: var(--gris); }
+
+a { color: var(--violet); font-weight: 600; }
+a:hover { color: var(--violet-fonce); }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 2px;
+}
+
+/* Page d'accueil : liste des missions */
+ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+ul a {
+  display: block;
+  padding: 18px 20px;
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: 14px;
+  color: var(--encre);
+  text-decoration: none;
+  transition: border-color .15s, transform .15s;
+}
+ul a::after { content: "›"; float: right; color: var(--violet); font-size: 1.2rem; line-height: 1; }
+ul a:hover { border-color: var(--violet); transform: translateY(-2px); color: var(--encre); }
+
+/* Formulaires */
+form, fieldset, #boutton {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: 18px;
+}
+fieldset { padding: 24px; border: 0; display: grid; gap: 12px; }
+#boutton { padding: 24px; }
+#boutton form { border: 0; display: grid; gap: 12px; }
+
+legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 4px;
+  padding: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--encre);
+}
+
+label { font-weight: 600; color: var(--encre); }
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--bord);
+  border-radius: 10px;
+  font: inherit;
+  color: var(--encre);
+  background: var(--fond);
+}
+input[type="text"]:focus { border-color: var(--violet); background: #fff; }
+
+button, input[type="button"] {
+  justify-self: start;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--violet);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s;
+}
+button:hover, input[type="button"]:hover { background: var(--violet-fonce); }
+
+/* Zones de résultat (le palindrome répond par une alerte) */
+#pyramide:not(:empty), #motPlusLong:not(:empty) {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: var(--lilas);
+  border-radius: 14px;
+  color: var(--encre);
+  font-weight: 600;
+}
+
+#pyramide {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  letter-spacing: 0.25em;
+  line-height: 1.4;
+  overflow-x: auto;
+}
+
+#citation {
+  padding: 24px;
+  background: #fff;
+  border-left: 4px solid var(--violet);
+  border-radius: 0 14px 14px 0;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--encre);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

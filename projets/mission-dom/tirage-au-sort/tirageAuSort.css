@@ -1,0 +1,18 @@
+/* Mission 4 : tirage au sort */
+@import url("../style.css");
+
+#legendTaille { text-align: center; }
+
+#essaiAffichage { justify-items: center; text-align: center; }
+#essaiAffichage button { justify-self: center; }
+
+#affichage:empty { display: none; }
+
+#aleatoire {
+  min-height: 3.5rem;
+  margin: 8px 0 0;
+  font-size: clamp(1.8rem, 7vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--violet);
+}

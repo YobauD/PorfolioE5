@@ -12,7 +12,6 @@ portfolio-e5/
 ├── projets.html          Grille filtrable par compétence + fiches détaillées (<dialog>)
 ├── veille.html         Veille technologique RSA : fonctionnement, démo interactive, articles analysés, fil automatique
 ├── e5.html               Épreuve E5 : 6 compétences, tableau de synthèse (#tableau), documentation (#documentation)
-├── certification.html    Certifications (sous-menu E5)
 ├── contact.html          Formulaire validé en JS (Formspree ou mailto) + liens pro
 ├── assets/
 │   ├── css/style.css     Toute la mise en forme (variables en haut du fichier)
@@ -45,8 +44,7 @@ Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) 
 2. Nom, formation, expériences, LinkedIn et GitHub sont déjà remplis. Aucune adresse email n'est affichée sur le site (choix volontaire).
    Astuce VS Code : Ctrl + Maj + H (rechercher et remplacer dans tous les fichiers).
 3. Pas de photo : un cercle violet avec les initiales « YD » (classe `.monogram`). Pour ajouter une photo, remplacez `<span class="monogram">` par une balise `<img>`.
-4. Les documents des projets sont dans `docs/consignes/`. Les autres PDF à déposer sont listés dans `docs/LISEZ-MOI.txt`.
-5. Statut des certifications : dans `certification.html`, remplacez `status--todo` par `status--done` (Obtenue) ou `status--progress` (En cours) et adaptez le texte.
+4. Les documents des projets sont dans `docs/consignes/` et ceux du stage dans `docs/stage/` (voir `docs/LISEZ-MOI.txt`).
 
 ## Formulaire de contact
 
