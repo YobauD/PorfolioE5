@@ -10,13 +10,16 @@ portfolio-e5/
 ├── index.html            Accueil : hero, chiffres clés, compétences, projets à la une
 ├── a-propos.html         Profil, frise de formation, expériences, outils, ambitions
 ├── projets.html          Grille filtrable par compétence + fiches détaillées (<dialog>)
-├── veille.html         Veille technologique RSA : fonctionnement, démo interactive, articles analysés, fil automatique
+├── stage.html            Stage de 1re année : missions, documents, évaluation du tuteur
+├── veille.html           Veille technologique RSA : fonctionnement, actualités, fil automatique
 ├── e5.html               Épreuve E5 : 6 compétences, tableau de synthèse (#tableau), documentation (#documentation)
-├── contact.html          Formulaire validé en JS (Formspree ou mailto) + liens pro
+├── contact.html          Formulaire validé en JS (Formspree) + liens pro
+├── mentions-legales.html Éditeur, hébergeur, données personnelles (RGPD)
 ├── assets/
 │   ├── css/style.css     Toute la mise en forme (variables en haut du fichier)
 │   ├── js/main.js        Menu mobile, menu déroulant E5, filtres, fiches, formulaire
-│   ├── js/veille.js      Fil d'actualité (lit data/veille.json) et démonstration RSA
+│   ├── js/veille.js      Fil d'actualité (lit data/veille.json)
+│   ├── fonts/            Police Inter hébergée sur le site (licence OFL)
 │   └── img/              favicon.svg
 ├── data/veille.json     Articles de veille, réécrit chaque jour par GitHub Actions
 ├── scripts/update_veille.py  Script de mise à jour du fil (Python, sans dépendance)
@@ -33,7 +36,7 @@ portfolio-e5/
 | Cartes | `#FFFFFF` |
 | Texte titres | `#111827` |
 | Lilas (encadrés) | `#EEF0FF` |
-| Police | Inter (Google Fonts), 400 à 900 |
+| Police | Inter, hébergée dans `assets/fonts/` (aucun appel à Google Fonts) |
 
 Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) : changer `--violet` recolore tout le site.
 
@@ -57,6 +60,15 @@ Toutes les couleurs sont des variables CSS dans `:root` (début de `style.css`) 
 1. Le code est dans le dépôt `YobauD/PorfolioE5`.
 2. Settings > Pages > Source : branche `main`, dossier `/root`.
 3. L'adresse `https://yobaud.github.io/PorfolioE5/` est à reporter sur le tableau de synthèse officiel.
+
+## Sécurité et RGPD
+
+- **HTTPS** imposé par GitHub Pages (case « Enforce HTTPS »).
+- **Politique de sécurité du contenu (CSP)** dans chaque page : scripts du site uniquement (le petit script de l'écran d'accueil est autorisé par son empreinte SHA-256), formulaire envoyé seulement à Formspree, vidéo seulement depuis youtube-nocookie.com.
+- **Aucun tiers au chargement** : pas de cookie, pas de mesure d'audience, police hébergée sur le site, vidéo YouTube chargée seulement au clic.
+- **Données minimales** : pas d'adresse e-mail, de téléphone ni d'adresse postale sur le site ; attestation de stage masquée.
+- **Formulaire** : case de consentement, champ piège anti-robots, liens vers la page Mentions légales.
+- **Fil de veille** : les titres sont insérés avec `textContent` et seuls les liens `http(s)` sont acceptés, ce qui bloque l'injection de code (XSS).
 
 ## Points techniques à expliquer à l'oral
 

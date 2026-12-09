@@ -18,6 +18,15 @@
    14. Responsive & accessibilité
    ========================================================= */
 
+/* Police Inter hébergée sur le site (aucun appel à Google Fonts : pas d'adresse IP transmise à un tiers) */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+}
+
 /* ---------- 1. Variables ---------- */
 :root {
   --bg: #f3f4f6;
@@ -1657,3 +1666,14 @@ html.show-splash .splash.is-leaving { animation-delay: 0s; }
 html.show-splash .hero-squiggle path { animation-delay: 2.1s; }
 /* Fil de veille sur fond blanc : la ligne de mise en page reste lisible */
 .section--white .feed-how code { background: var(--bg); }
+
+/* =========================================================
+   Mentions légales
+   ========================================================= */
+.legal { max-width: 820px; }
+.legal .callout h2 { font-size: 1.35rem; letter-spacing: -0.02em; margin-top: 30px; }
+.legal .callout h2:first-child { margin-top: 0; }
+.legal .callout p { margin-top: 10px; line-height: 1.7; }
+.legal a { color: var(--violet); font-weight: 600; }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-bottom a:hover { color: var(--violet); }

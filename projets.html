@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ipzdglXZEYAocW2fu4uRkBDa9+CpFBTFvJPiLASXlhQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action https://formspree.io; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Projets | Yobau Doguie</title>
   <meta name="description" content="Réalisations professionnelles du BTS SIO : réseaux Cisco, Active Directory, GLPI, applications web.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
   <!-- Écran d'accueil : affiché seulement à la première page de la visite -->
   <script>try{if(!sessionStorage.getItem("splash-vu")){document.documentElement.classList.add("show-splash");sessionStorage.setItem("splash-vu","1")}}catch(e){}</script>
@@ -390,7 +390,7 @@
     </div>
     <div class="footer-bottom">
       <span>© <span id="year">2026</span> Yobau Doguie. Tous droits réservés.</span>
-      <span>BTS Services informatiques aux organisations</span>
+      <span><a href="mentions-legales.html">Mentions légales et confidentialité</a></span>
     </div>
   </div>
 </footer>
