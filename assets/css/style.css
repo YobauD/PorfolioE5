@@ -1677,3 +1677,180 @@ html.show-splash .hero-squiggle path { animation-delay: 2.1s; }
 .legal a { color: var(--violet); font-weight: 600; }
 .footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .footer-bottom a:hover { color: var(--violet); }
+
+/* =========================================================
+   Veille : exemple RSA en schéma
+   ========================================================= */
+.rsa-ex {
+  margin: 56px 0 0;
+  padding: clamp(22px, 4vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--bg);
+}
+.rsa-ex-head { max-width: 62rem; }
+.rsa-ex-head h3 { font-size: clamp(1.4rem, 2.6vw, 1.8rem); letter-spacing: -0.03em; }
+.rsa-ex-head p { margin-top: 10px; }
+.rsa-mod {
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: var(--lilac);
+  color: var(--violet-strong);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.rsa-ex-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.rsa-ex-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+/* Flèche entre deux étapes : l'ordre des calculs compte */
+.rsa-ex-panel + .rsa-ex-panel::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -34px;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+  background: var(--violet);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.rsa-ex-who { font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+.rsa-ex-panel h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: -6px;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.rsa-ex-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.rsa-calc { width: 100%; margin: 0; display: grid; gap: 10px; }
+.rsa-calc > div {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--bg);
+}
+.rsa-calc dt { font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.rsa-calc dd {
+  margin: 4px 0 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.rsa-calc b, .rsa-squares b { color: var(--violet-strong); font-weight: 800; }
+.rsa-calc sup, .rsa-squares sup, .rsa-ex-note sup { font-size: 0.68em; }
+
+.rsa-keys { display: flex; flex-wrap: wrap; gap: 8px; }
+.rsa-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.rsa-key .icon { flex: none; }
+.rsa-key--pub { background: var(--violet); color: #fff; }
+.rsa-key--priv { background: var(--ink); color: #fff; }
+.rsa-ex-note { font-size: 0.92rem; }
+
+.rsa-packet {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 2px dashed var(--violet);
+  border-radius: 14px;
+  background: var(--lilac);
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.rsa-packet strong { font-size: 1.3rem; color: var(--violet-strong); white-space: nowrap; }
+
+.rsa-squares {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+.rsa-squares th, .rsa-squares td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.rsa-squares th { width: 4.2rem; color: var(--ink); font-weight: 700; }
+.rsa-squares td { color: var(--ink); }
+.rsa-squares tr:last-child th, .rsa-squares tr:last-child td { border-bottom: 0; }
+
+.rsa-result {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--ok-bg);
+  color: var(--ok);
+  font-weight: 700;
+}
+.rsa-result .icon { flex: none; }
+
+.rsa-attack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 28px;
+  margin-top: 28px;
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: #d1d5db;
+}
+.rsa-attack h4 { font-size: 1.15rem; color: #fff; letter-spacing: -0.02em; }
+.rsa-attack p { margin-top: 8px; }
+.rsa-attack strong { color: #fff; }
+.rsa-attack-compare { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.rsa-attack-compare > div { padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.07); }
+.rsa-attack-compare dt { color: #fff; font-weight: 700; }
+.rsa-attack-compare dd { margin: 6px 0 0; font-size: 0.93rem; }
+
+@media (max-width: 1080px) {
+  .rsa-ex-flow { grid-template-columns: 1fr; gap: 40px; }
+  .rsa-ex-panel + .rsa-ex-panel::before { top: -33px; left: 50%; transform: translateX(-50%) rotate(90deg); }
+  .rsa-attack { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .rsa-attack-compare { grid-template-columns: 1fr; }
+  .rsa-packet { flex-direction: column; align-items: flex-start; }
+}
