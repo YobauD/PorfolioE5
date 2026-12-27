@@ -1,11 +1,59 @@
 {
   "topic": "Chiffrement RSA",
-  "updated_at": "2026-12-26T11:48:37Z",
+  "updated_at": "2026-12-27T11:55:26Z",
   "sources": [
     "Google News (fr)",
     "Google News (en)"
   ],
   "items": [
+    {
+      "title": "WhatsApp déploie un chiffrement post-quantique hybride sur les conversations individuelles, les groupes attendront 2027",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDl2T1BXYUlpalFmcnJBcU5nSWxEMVEybjRKQVVPeHNQeG5LTFJiZy0yRmpFT2VPSTRoTVlna0lvcUdfYWZzQ0dOZHlyZmkwYXk4X2RORmxUYy1CVVZTd0ZyR1VyLVU3YWdlWU5EZmJMU2N2ZzcteHFLVmVVcG43b2ktVUlLd0lPRzV3cTlZRWhpMnFaUkVQVXg4RWhuTkVqVUhsTVpOMEQ0NHR4ZEE?oc=5",
+      "source": "IT Social",
+      "date": "2026-12-27T09:55:02Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
+      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLTQzeThZRE02emlVNEdHRG1fOWdmMlR4bVpvRk45VnJiUGREXzlfVzhGWG5BM21mN1JLUS1TdkNnOS11bU1JWkpPVXpQYTJOTnM2dHV6M2NUeW10R0ZmQ2I0c2NFc1V2azhUdGlWTTRiLXBaVldmVEZURkszcjNfbkF6UEZ2TVAxQUJRSzhWRGctdkVSZFQ4dXM0MmJrS2tFWlUzY3dqVjE5QW52UlhwaTVIMjZ5eGlYcmFBSW5wMmFrQWo2RjQ3NGx5RVFIa0ZmRko3eThzbHpNRl9xVzJOYmlTV3kyTDJtZGt6SUd3Q0RlN0U5aUczUm9vRHJkUQ?oc=5",
+      "source": "GlobeNewswire",
+      "date": "2026-12-27T08:37:28Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
+    {
+      "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFdIVUN2TDhCLWNWZllkNHp0UEEyNlA2NHpXYUxrSEc4ZDZ5M3ZTcEhFYklmVEFGeFZkRHFkMktTbDVpVHVMcVVEUFBxYlZSS0haUTZORWNLNFZteGNQM2QwdDRzMzJfX1d4V1pJUkE0Y0UxTV84UHdmN1llSG5DWU5NSm9QNUM2LW9vM2Q4V0h3Tk13azRsak9ZUHRXVm0tWkI5ajdmeDdLNS1tZGYzLXNzYjloaWNRUkHSAb8BQVVfeXFMTnctR3RjQlpiTnJKMUJjc2R0Q3M2bm5MYUI4UkRwaW1NQTJiVExCSEMwT19OTlJvTmJhWkVtT3VRWngzbV9jaDhobERzbVU1aHRpeHU2blh6NjdXYUxod1lvSE5pQlBiQngzYjVhZTMxdGxFbzMyN0tTVE1xZ1RuSGdFNFZoX2NMZnZ3UGVtMUJtNlFBMDhwZVFpdjhtdng2MmNfZ1RGc21WSld0RVA4LThWTWlZb3NBRTZ5bUpWX0E?oc=5",
+      "source": "Quantum Computing Report",
+      "date": "2026-12-27T00:16:22Z",
+      "lang": "en",
+      "theme": "normes"
+    },
+    {
+      "title": "Proton VPN passe à la protection post-quantique sur Android et iOS : voici ce que ça change pour vous",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjczckJFRkpyVk5PbUZ3NG9uSVNjTmhkSFFqcVM5bHV4NHBlQWM5d3Zpc0ZfemxHLU5RenNyeVU3R2dYMHlXZmU0X2tKeWhrS29MTG56RlItY3IyMDFOckVjRVhfQlkxRF9RMkZlNGZ6eHFNb1JHeXp0VmVIZWFGam90U2drNmtQenJ3aE1jaU9ORzZHUGMzUWNfTQ?oc=5",
+      "source": "PhonAndroid",
+      "date": "2026-12-26T14:11:00Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
+      "title": "Could AI Crack RSA-2048 Before Quantum Does?",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2RTRVhiUDg0NUhDMmhXZGMtLV9fWWFmWjd0QnRRanBoLVczc25rWXFmQjRoX3RzNjY3alhLU1Bmdzh1VW9kYV8tMk1yZzhUUTZoVTJFQWVxZWRqLUJzTG8xeTBfSHRIY2lkWEIwS3piOUh3bUZ4NUFIOW1kWmJJcDVnV2JaVjFlNjl4SQ?oc=5",
+      "source": "BankInfoSecurity",
+      "date": "2026-12-26T13:06:33Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
+    {
+      "title": "QuSecure GovSmart Post Quantum Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdU40V0NQdmJHeGZEUVBiUElNVnQ2dERvNUc1UEYwcDVXNEpxZWprUC1GbXZoc19xZmJjak9HY3JTbnI3blBOT2NXdmZKRnVFb2piR2czN2RRRHJzX3YtZkNoeVQwY09jNmF6QWxSRGhlamZ1Y01mRG54d29FVjY2RUxicw?oc=5",
+      "source": "App Developer Magazine",
+      "date": "2026-12-26T13:00:56Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
     {
       "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm1JWUlXWTlTTG1iWm0wcXY5eUJPS1RVRlFsUHJrbFZQZjZKZmVFRi0zYjZuRVRJSDZXeWpSY2R5YmlpYndzZlpvTnZKNThHVVhlNmpXRW50ZHVZMXllRklJZmdYeUJuaWJzcF9kTGhYM3FoNy1XckRaRFdnT0dLLURGcU9JVUx2Xzdic3N3bw?oc=5",
@@ -29,6 +77,14 @@
       "date": "2026-12-25T19:10:57Z",
       "lang": "en",
       "theme": "quantique"
+    },
+    {
+      "title": "Validator Voting to Transition XRP Ledger to Post-Quantum Cryptography Is Scheduled for March 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1gtbG5ndC1teTJxOTRxN01XZVZHNllETUpUYWVQanJvQjdSdUdUU2Rya19qS2UycF81cHBzMWFMUl9vTG5DVmw5MVBjZi1kZEN0alMwa3hucUtNYzlYel9mR0RFeGZVemF5eHk3eWFBTnJHQkMxYnBZdGhqaUJSd05MRHFYQ044cWxhdlFmdVI1clB4ZF9PNFNSWjB2bjUxcDNVbHZINjFzeDRKbHREblRmdnEtSlk4VlFLLXJaTUJCZw?oc=5",
+      "source": "Incrypted",
+      "date": "2026-12-25T15:52:07Z",
+      "lang": "en",
+      "theme": "normes"
     },
     {
       "title": "The TechBeat: Nobody Broke RSA-2048. But AI Is Shrinking the Post-Quantum Safety Margin (12/25/2026)",
@@ -103,6 +159,14 @@
       "theme": "quantique"
     },
     {
+      "title": "Le Japon lance un groupe de travail sur la cryptographie post-quantique, le gouvernement visant des mises à niveau de sécurité d’ici 2031",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYjR0M3hxSkxibFZsaHo4SG9tdTltMWt2cmlSREZGYUVubU1JQ1psdDdHeXB5MjItMERDOEJuS0JmLXFSN1Rpenh3RDlvMnJxUXlXQUcxYzJfN3NnNTBoQ2gtblR2SEJSd01OMDFXQ3VBZTZfcnRkZi1SblFOTWdXWVBLSnZkOFJWUF9IVlhyOXBJS2ZJanBOU2Vuck9HS01pZnVHLVA2LU5kRmRGV05zcmhsV1AwUGxzRnZWWjByaHFENkNtWGlGWFF2VTM5enNVY2txZTZpOXVsQ2RjSFd6WU1JbjVoT2NlUjdNZDNR?oc=5",
+      "source": "WEEX",
+      "date": "2026-12-25T05:01:03Z",
+      "lang": "fr",
+      "theme": "normes"
+    },
+    {
       "title": "BNB Chain to Introduce Post-Quantum Cryptography in January 2027",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FczFyU016M3Z5Y1pHYlFBQnFkd0FPY041NHpLQU1WUXdjRG1FTEJoWXI2QmljMkQ4MWFlWDl6M212MlN0NWhlRUpzS1VTby1ERkl2MA?oc=5",
       "source": "bloomingbit",
@@ -119,35 +183,11 @@
       "theme": "quantique"
     },
     {
-      "title": "Meta Accelerates Migration to Post-Quantum Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3U1ZpYThFcG9QUG16WjhlazJiTWhfRi14UXVGZHp0WmZMVlZGbWdQX2NfLWFLV3NNUTJiSlF0ZlBUaHpFMXhyQkY5ZWpRZ3Y2MzNZNk9ybHg?oc=5",
-      "source": "Israel Defense",
-      "date": "2026-12-24T16:48:06Z",
-      "lang": "en",
-      "theme": "normes"
-    },
-    {
       "title": "WhatsApp déploie le chiffrement post-quantique sur mobile et Web",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEFYakM3MUphbGpCNXBTS1pYelpaVXlwekw0R1g1MGdVaU5oU1dPUzdTaWg0SHNiRl8yTEhwOURITXZySWc4QlBMZHNJTzhIcFpnekNUbUo1UXNJeUo0OGZrTjRON1NieXpkQkFSTzktTF9iU0lyQW13V20tRzQ0NHBSSUg3UTBsdlg0dURydk9xUlE?oc=5",
       "source": "EcranMobile",
       "date": "2026-12-24T16:00:00Z",
       "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "Post-quantum cryptography (PQC): A 2026 progress report",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXVWdzaS1HVW5xal9nSEp2Wm1MSDQ0c3dHeEE5Z2VwcV9UOGpfSkZCb2tDQWVZcUhoTUd0V3ktUmVBc1JwTXJJdEI3elRFYi1QbWFqeF9KbDdaSGJnaUo1TXYwNU9pQy1oZkgzLS1KSTYtWXg1dHRteFJUSnM1dw?oc=5",
-      "source": "EDN - Voice of the Engineer",
-      "date": "2026-12-24T14:44:17Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
-      "title": "US House Urges 48 Finance, Crypto Groups to Shift to Post-Quantum Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03aHlwbUdZdDlYY3UzRkRvRzNwbmw2OEJROWp3QTBRM2Y0Q3BRdkVRSnJrbFRMcXhPcGJpUnlBcXVqLWVhbDRJc1dLZXc4SHNzdE5lUA?oc=5",
-      "source": "bloomingbit",
-      "date": "2026-12-24T14:28:15Z",
-      "lang": "en",
       "theme": "quantique"
     },
     {
@@ -183,28 +223,12 @@
       "theme": "quantique"
     },
     {
-      "title": "Post-Quantum Cryptography Critical To Counter Threats From AI Advancements",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3ZGUDBKRXdZTXhlT2ZoaEx5WmJ6SnU2VVNyZ2k1YVhmdHpQc3l4REp1SHNUVi1KU1VacUpXelJydURENEg2WnNob1JFbUFoaDZqc3ZQM2d1NUVQWVRxMWFmQnRUNklxMGsteVE4M1VBSTZOVjRocUNvX0o5OG1lNlhxRjhnUDNmTUNVZm8wUkNfYjhRNUhQaDJkMkpxOHhKYkl1SzVuMHhaTUR0VmlCcg?oc=5",
-      "source": "CXOToday.com",
-      "date": "2026-12-24T12:13:31Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
       "title": "WhatsApp déploie le chiffrement post-quantique hybride",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjBiSWdVTTZudldzRWhqS1l2dlYzZWhIdEJ5MWNOYm1qUkctTFVkQ19Tc193TFpJWVJQUUJ1UFJCdWJpNHdvVlI0Rm9ENmg4bVRoMWZxNFBNTDNBUE9kQk1ENUFRN3QxR2JjX1d1d3ZONTlVVDhHSXFHQTc2bXBvdDdneXMwTEhZUGpmNHNiMFlPM1h0UElDTjFnSDhUVEFYODBORmtOaHQ1dTJNRmdWMzVVVUF1YzdPSmxZQkhWYw?oc=5",
       "source": "KarloBag.eu",
       "date": "2026-12-24T11:26:23Z",
       "lang": "fr",
       "theme": "quantique"
-    },
-    {
-      "title": "IOSCO calls for transition to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1Q3Qm9FTmVlX3pINUY4VkJJYTFyUDZ4cXAyZ3AtMTJNYzFKem5Jc21wMEhCTGZXR1NOcmstQkNCVUpYeUFCSmlxeXhNeGNHcDRMQkVrYjV2WmhlRlpyZHlDdUZvWFRXUjE1OF9mWERHeFgwUWlSdUk3T25uYkpQS1NJaUd4SlJs?oc=5",
-      "source": "Funds Europe",
-      "date": "2026-12-24T11:23:49Z",
-      "lang": "en",
-      "theme": "normes"
     },
     {
       "title": "Après Proton Mail, WhatsApp passe au chiffrement post-quantique, mais sans option à cocher — Frandroid",
@@ -219,30 +243,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQzVIYUVuS0Z5WG95d2F6djlOWlIwc2p6UDBfOEVIbndhako4Ykx0WmZFTXF1QTdlejkxU29IQU0yS0FxV3VZOURRZFBtSURaQk5ldm9wZFNYRUlFdk1PbkhRcW9pLTVDaWl1UGRWZ1NzMGg3ZXZxWkNiM2pnM1FhNDVaT25aOVdnUWxkN283QW13cTFOeHpxRnk1MjVWYmxYT0ZFRzNwLUo3RTV1MVJiQmM4bjUtd3dnVXhzeDQtck94bW1nVC1BcHc3SEw?oc=5",
       "source": "01net.com",
       "date": "2026-12-24T10:55:12Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "WhatsApp lance le chiffrement post-quantique dans les discussions à deux",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnRiVFRYcnM0bHVFMFA5SHBPUkw2c1BWWTc5cGRKVWFpcjF4c3hfLV9TRUFfeWxqVWh1V25NbzVxcHJ2SjVjUkZlVEpMa3RLT2tBRHdsOFBPZ05rQlJBOWYwZXg1VTF4TWdqeHBxRTFMLThWWWRfRXVNX1R5S3U3cXB0VUdXRno1d0pGWWpseXRrZW81elE?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-24T10:48:14Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "WhatsApp, chiffrement post-quantique sur Android et iPhone",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDZ3MGQwQnFsSmozRVl0VWIwQm5pcFpYbElhMW9hQkFPYlhXZmlPU0tLN1I5X01qcnBjaTkydnpLUW10TVhBcThKREU5akVCZzNad1RyZk42Sl9jX1dKLU9idUVkc3pIbk85WW5rb290Z2Z3b2tJYXo4ZnZEQ3Y5M2JDVEdISDY4MU91b1gySVJlTTJDMXQyTw?oc=5",
-      "source": "Meteora Web",
-      "date": "2026-12-24T09:46:01Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "Une menace à retardement pour vos secrets : WhatsApp lance le chiffrement post-quantique pour protéger les messages",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xQTVpWTc3QUk2R2RPNUxvQS1jQXhMeVVSbzA1TVUxMC1IejNCNU91NEtsYy1CS3l2alNpem5LZDJNV0Fxam05c1VPXzVjdkl5cW8yakhERnhMbXNrc2hhRzU3WUw3a29nckk5RVNaMHdYNnVGTWhjbWhPeE8?oc=5",
-      "source": "Presse-citron",
-      "date": "2026-12-24T09:00:01Z",
       "lang": "fr",
       "theme": "quantique"
     }
