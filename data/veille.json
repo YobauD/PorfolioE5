@@ -1,16 +1,88 @@
 {
   "topic": "Chiffrement RSA",
-  "updated_at": "2026-12-29T13:45:53Z",
+  "updated_at": "2026-12-30T12:58:46Z",
   "sources": [
     "Google News (fr)",
     "Google News (en)"
   ],
   "items": [
     {
+      "title": "AI Sounds Alarm for Global Cryptographic Systems! Wave of Post-Quantum Cryptography Migration Drives Surge in Consulting Orders",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHU4Q1BSbVdpWnY1UjhkNnFXOVVqbXpiR2lnNHdkeG9GVE5fTmp0S1l2TV9RNTVYamZfMzUxSjlfaDNmV3NVdHM3VHFDcWYwdC1sWTlxTUVDTS1maUdTaEY5YVBhLWVpMG5WLTFCLXNVeW80VXJFek5NcDVzWUpvbVlXTl9PQlZKZF8wWUEyQlhnYjdhMWt3aE94eTA2Y2h0QTBocTFrSQ?oc=5",
+      "source": "富途牛牛",
+      "date": "2026-12-30T12:03:00Z",
+      "lang": "en",
+      "theme": "normes"
+    },
+    {
+      "title": "Google déploie le chiffrement post-quantique sur Android dès janvier 2027",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWRqTF9FTXAtcmFSR1ktQXJIZDM4ekdXbjlJcThVNFlZS0c1MWZ5b2RTdG5LbEl6bW50ZHpZRDgyOUszU2hpWU1fQW1OQ1BDZVpEeXNwdFlFZXU4aE9iMEplT2YtNUJDVWowOHZ4NFZaMWRNM1RCc0VnYmlsYWZwMjVybWxHaTVpUUp5UW00LXctSW5lTGhEVFdlT1Y?oc=5",
+      "source": "Head Topics",
+      "date": "2026-12-30T10:53:00Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
+      "title": "Pourquoi le chiffrement post-quantique s’impose dès 2027",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZDZuUTNEdDE1NHhFQTRQR0ZITENfTEVxRmxXQ3RucFp1V1JLYUJGX1N2dlYtMEEwOGwwbG5kXzlDUGdhWHhWMFBGY2pXZHhtejQzOXAwUDFJVU9ETzF2LVlvdTFvaGxQZzlkQmVYLWVwR0lC?oc=5",
+      "source": "dcod.ch",
+      "date": "2026-12-30T09:30:00Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
+      "title": "South Korea Races to Shift Cryptographic Systems but Lacks Usable Patents",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PQWt0UkF6eWxSeXdhcnVTdTV5Vlp4MlVQLXhQTkRZOVoyX3o5UU1nZmVZNjQwaWdhdm1fLXJEc1FSbXA2M0diNDBEVQ?oc=5",
+      "source": "매일경제",
+      "date": "2026-12-30T08:11:08Z",
+      "lang": "en",
+      "theme": "general"
+    },
+    {
+      "title": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kMDFueTZYVi1hdTlBSFNsc2hER0JmQ0x2MnhpMW81UTRsSTZfWEZIRzFTQS1DaExnN3VDNkwzOVI4Mnp5Q3VVaDZZMVd0QUFGTFdDemFOcER1MmhmZzNXZUVn0gFnQVVfeXFMUE5MUkZSZThKekZLTk1odnZ2V3F1Q1JwWV9BZG00TDFMUWJxVUNzRm9aVWQxQmJMVVJVdmlOcG04d3ZjOVZORlB4THQtRElQM3NFNEpxQUsyYkZ6aTc4aGk4ajc5VlFERQ?oc=5",
+      "source": "CyberSecurityNews",
+      "date": "2026-12-30T06:21:56Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
+    {
+      "title": "Marvell LiquidSecurity 2 Gains NIST Certification for Post-quantum Cryptography",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWno4U1U5Y2lVejNDVjlEQktTRUlpRWZQRXRNT3pBSDIyZEpRaVdKQUNRWXpxNHNKcWtJUzhyM3dyWlNhYWV6aWpZaXZoWDhaWnlOM3dtdUNmczEwWXJtejhsNlBEMWxMRS1DQUlncWtHUENRRV83X01nRjN2STk3aEcxTjZaWG15Wk05eTduZURfRy1pd1NFd252Sm81R1VwaE93OEZVTQ?oc=5",
+      "source": "EE Times Asia",
+      "date": "2026-12-29T23:54:44Z",
+      "lang": "en",
+      "theme": "normes"
+    },
+    {
+      "title": "Les développeurs de Zcash dévoilent un zk-SNARK post-quantique pour NU9",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXVZdk4zbW82aFdnU0lkdDRXN01QVnVDWnlRelZubEsxak1XczJKTjVNQTZNNHltYV80emx0RVdVTTN2M1NYVHQ0cFgwMWx3VHBVdXhfQnBNVjlsZF9IdHFJbmljcXZfRzdhZXJVVmRFMldEem5mWmRob3lfZVhGYk02UE1KdWt3RUxz?oc=5",
+      "source": "CoinMarketCap",
+      "date": "2026-12-29T20:45:00Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
       "title": "Akeyless 2027 Predictions: Post-Quantum Cryptography and the End of the HSM Era",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkp4U3R6RzlfTlRMUUVDWEZhZ2pPOWtmdHh4akN6SVhEbk1xd3NCWnotaDFxbWtiM3d1WnhRZTdjVGRVbXdiQkp0amVvOFNRSWlOQUJXcGVDVXdMUzZmREROa1dIb3hXZWhnTC1iOExDaDYxa20ydnBYZklfSlJvVnJrdy0zeUozcG8ySUZ3YWp5MjVGNVNJd0sxT2RHX2lrNUxnQllkX19XZw?oc=5",
       "source": "VMblog",
-      "date": "2026-12-29T13:18:48Z",
+      "date": "2026-12-29T18:02:46Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
+    {
+      "title": "WhatsApp : le chiffrement post-quantique arrive sur iPhone",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFRsMlZUODk3V1RSRGVycXBSTlR5V094Rk9QN3hrLTgyOFFZd1hPcjJBR0d0Mmt6a1labFl3TzdhaWZIdHRwd3RpUW5GRG5lVDVIeENfckp4QkV6ZDFiZ2ZzZVJ5SGlLamhLVzlSUmd4eTQxa1JpaDNEQjYtQzAzNA?oc=5",
+      "source": "iPhoneSoft",
+      "date": "2026-12-29T15:39:40Z",
+      "lang": "fr",
+      "theme": "quantique"
+    },
+    {
+      "title": "Post-Quantum Cryptography: How MSPs Can Prepare for 2027",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONldFOFNvRXpVTUF2eXhSR2ttRDZiMEFVYUFyMEM4dzhnZFFnMVp1ZGNuUm1KSzh3RXJHN29QTHNPbFh3T3RIZ1pYY0lzTWhrbVBmdWdXNm5Qa1hhZXBRaTk2c2NmZC1HVDhWS3A0akN0NHJ3UTAyOXdaN3BMckdVUzkxd0M0b1E?oc=5",
+      "source": "Channel Insider",
+      "date": "2026-12-29T13:54:46Z",
       "lang": "en",
       "theme": "quantique"
     },
@@ -42,7 +114,7 @@
       "title": "WhatsApp : c'est quoi le chiffrement post-quantique, ce nouveau bouclier pour protéger vos conversations",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2QyN0VXMzBPOF9KQWxlbFdmdjh0ZnRhSTBVYXlDUTFqU3JNSHRUVWxhejNPVXNWOEhLZGhJLWFXenI3UUluQU5zSl9UeDNUazhMUXBHTFVYdEU5dWJjekx2VllOUnR6bDN5d3d4ampKa0R0OG9CbDhRUXh5SHV5SFlVM2dsMVBBdU5zWHdONGNvTkRMdHFsRmtoWHZjaTdWRnlUWWxVV1AtNEdLWHBNZ2FXQTNqYUhXT3pBTTBxdE5HQmxGX2RXNzZ0N1h1QWFqZ2UxZQ?oc=5",
       "source": "RTBF",
-      "date": "2026-12-29T09:40:27Z",
+      "date": "2026-12-29T09:30:18Z",
       "lang": "fr",
       "theme": "quantique"
     },
@@ -171,78 +243,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmRWVHMtTE41V2pkNXVwTUV3UGxfazBwSkdDYlo2N1NrdFdsTzJSZjd3bEEtLTVKcmE0czZSQ01tTFZTY3dMWkNuNFVwQ2VjT19udkQ3ZUlNb29UZlFmNkpFYUtiQkFha1FHeXdvbWxkeWtKdGhLeVRUTGRYcVVmbnlXQ25Kb1hzLUd3Uzk1SEptOTBtcWFhWllzcmJjdF9KdDZzYkNDU1E0UlZDU2Rv?oc=5",
       "source": "varindia",
       "date": "2026-12-28T09:08:09Z",
-      "lang": "en",
-      "theme": "normes"
-    },
-    {
-      "title": "\"Steal now, decrypt later?\"…Financial sector gears up for shift to post-quantum cryptography",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yMXpDNzEyTmVfQS1KdGdCWUlVcTlkN2IydUFCd0xQblRRYXBEUTk5U0tqT2laS093RVA5MHJrZFBmOXE2YzRCdzE0dDdBT1VtejJ0X1NnY2UzMWg3SmY1RU1pRzFGSjJaa09FWk1FWQ?oc=5",
-      "source": "머니투데이",
-      "date": "2026-12-28T06:00:00Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
-      "title": "South Korea's Xenon Partners with Keypair on Post-Quantum Cryptography AI Platform, First Collaboration Since KOSDAQ Listing",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zSGduMU9mcVZ2Vl95YnVKaFFXbjdhVVNETlZGUXE5NXZaTkVUd0ZiYmRNM0pMUURERHA5NHZhM1Jka1VrMi1lYkhWTWJRMUlKMXNaYVZhSDY1N29pUUMySmthX0hlS0ZZUDFlZ2Vld3VIaURVM0E?oc=5",
-      "source": "BigGo Finance",
-      "date": "2026-12-28T05:55:00Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
-      "title": "WhatsApp déploie le chiffrement post-quantique avec une activation automatique",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1VPWWtHY3ZFTzh3SDgtSDNSU3dHb0tqQWRxVERLRWhRdjdjMVp3VVZhZkZmendqdzI4VjJXUy1jX2ItaF9aTmFERTV4a3hRbldjSlpyU2RZcC1JZGV2MUZfLVpKY0NQbEdXQ0s3c0hXZkJfT0dzT2EzWnlpRDFYVk5feHgwYVJKeGxKc3lNRG1KTm9oTjRSZjNhSF95SWxTN2stV09B?oc=5",
-      "source": "lebigdata.fr",
-      "date": "2026-12-28T05:23:00Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "ASUS intègre la cryptographie post-quantique dans ses ordinateurs d'entreprise.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1ZOV1hsX2FHRU1vNXkzUUtFTkNwd19VRzFvdkxFQU1kSllfVWV3RjJ3TDZGYlNFOTZRa2RDd012MDVPYXluOXZLM3dUMnJuTnVoYm5VUi00M1BOVm84Q0JITmwzeGRSMTlIbGNPelc1ckd3ZlFfcTAtdVlJMEpmU0NkUjVXMl9HOU85MlBR?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-28T02:29:26Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "Takaichi ordonne au Japon de passer à la cryptographie post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmxJUmRnQ3pDUGdvM3ZIc1p4MDZWYUdLSy1xcUVxekM3VUpxcDM2Z2NiT2ZqcTJEa2lrWUdMeF9zZl9GSmZQb3NSakVFbmlYWlM1Q1hEcVdRM0ZUd0tTYno4OWMxOERwMlJpcDdiWkRnbE9UMy1RNWdxbzJxOEk1aU45MmJsOUVjVDZpSmpwN2pNMjJvMHFkUmMxZldmbWtLOGpyUFN2M3JESGptWWpKWW05eDVfTFYxQlE?oc=5",
-      "source": "IDNFinancials",
-      "date": "2026-12-27T23:00:00Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5",
-      "source": "TechCrunch",
-      "date": "2026-12-27T19:32:22Z",
-      "lang": "en",
-      "theme": "general"
-    },
-    {
-      "title": "Le dilemme du secteur des cryptoactifs face à la « transition cryptographique »",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkhuSDJjRHNyZS01d0hidTYxamt1WEpwNnBYUHZiRHp4UFhiUmpiOE9rMDZvQlNaY1dVQW5DY2xZQTl5OE1oUUUxY2dWV0IxUk1VM2JPeTJBMDljVGY3X2VfTUNGUmFMZXRGZlJwbThuWDdSN19ydlZQQUFuc2Rad3dqV3pRNEhOYWNYeWJNRTAyalZKY2hGSzk5b3NnYXBIOVA5Ymh3Mjc1ZEpSVkZSd3lQaDlMZFpUV1FJM0J2bVVRZw?oc=5",
-      "source": "WEEX",
-      "date": "2026-12-27T19:00:00Z",
-      "lang": "fr",
-      "theme": "normes"
-    },
-    {
-      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFZWdlVtQUJnNWl5QUo4UjZxbW43X2FIdVBOQ3R3bm1IQXJydDM5RUZhYXdvUTFlWFo1bm90TlpYakYzTmxOcm42MXotRmE0dkwxeHliWlZpM2hUTG1JYlBMbUZ5MGdPUFNvMl9FQlVfQ2o2WExhbEZFcndHdXF1TkpoZkpuenNzeVdvM2JEbnp2UGhUY3VteUlMNjZhQ2g4czRPTkRzNmI0UDR2SGc2cHo3MXpPZHloWEgw?oc=5",
-      "source": "Hackread",
-      "date": "2026-12-27T08:32:08Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
-      "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFdIVUN2TDhCLWNWZllkNHp0UEEyNlA2NHpXYUxrSEc4ZDZ5M3ZTcEhFYklmVEFGeFZkRHFkMktTbDVpVHVMcVVEUFBxYlZSS0haUTZORWNLNFZteGNQM2QwdDRzMzJfX1d4V1pJUkE0Y0UxTV84UHdmN1llSG5DWU5NSm9QNUM2LW9vM2Q4V0h3Tk13azRsak9ZUHRXVm0tWkI5ajdmeDdLNS1tZGYzLXNzYjloaWNRUkHSAb8BQVVfeXFMTnctR3RjQlpiTnJKMUJjc2R0Q3M2bm5MYUI4UkRwaW1NQTJiVExCSEMwT19OTlJvTmJhWkVtT3VRWngzbV9jaDhobERzbVU1aHRpeHU2blh6NjdXYUxod1lvSE5pQlBiQngzYjVhZTMxdGxFbzMyN0tTVE1xZ1RuSGdFNFZoX2NMZnZ3UGVtMUJtNlFBMDhwZVFpdjhtdng2MmNfZ1RGc21WSld0RVA4LThWTWlZb3NBRTZ5bUpWX0E?oc=5",
-      "source": "Quantum Computing Report",
-      "date": "2026-12-27T00:16:22Z",
       "lang": "en",
       "theme": "normes"
     }
