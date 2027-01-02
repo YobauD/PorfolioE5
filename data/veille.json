@@ -1,11 +1,19 @@
 {
   "topic": "Chiffrement RSA",
-  "updated_at": "2027-01-01T13:49:30Z",
+  "updated_at": "2027-01-02T12:27:32Z",
   "sources": [
     "Google News (fr)",
     "Google News (en)"
   ],
   "items": [
+    {
+      "title": "How to Make Post-Quantum Cryptography a Continuous Process",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFWdlZSbW5wNXMxcGNqdkJQSjh4QWRBSzlUX1k1WXAzTExYa3Z6S1lManFqODA5MEg5c0tvYkJCSXJRdzFHWTJJdndRb0tiblZ1VzYtdTlPelJFcFhLRl9lOWxwN0VXamNuSU5NMkFPbXFRNkVJc3BoSkwybUo3b1plQUpZSG5HX0h6bVk3dGZhQ3lmalN4ZDhEXzlYZw?oc=5",
+      "source": "BankInfoSecurity",
+      "date": "2027-01-01T16:59:11Z",
+      "lang": "en",
+      "theme": "quantique"
+    },
     {
       "title": "Android 12 : le chiffrement post-quantique arrive en 2027",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkRkY3lLUWxIam5USWRMWDdncVRjSU9IcHg0Wm0wcjlPQmpzOXctSC0yNTJxbkVqUHpYd0w4ZF9raDJLR014Tm9JWTNKeHk4RU5uSjFDMVlUdkc0cVhFS0RZaTdhelhUNnFxdU5hUjBLa1RSYVhRUktqVEdaX1h0Y2VybWppTi1BV0xpeTRhSUp0eHNVbi05bQ?oc=5",
@@ -191,6 +199,14 @@
       "theme": "normes"
     },
     {
+      "title": "Chiffrement post-quantique IA : ce que les garde-fous de Gemini et l'avis de l'ANSSI imposent aux organisations en 2027",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHl6ejBfQnpEeXNfUzBCNm5VdlYtNzJ0WWNuaUthM2xxYzAwRHlTQXRTWG9BRk01NkhEREN2NDdsRUNNbEVUMjU1REtlVXdDVFhCbTdNdzlsc1IzQjYwcXV3MEF5ZkVOenN1bDhtUVc5S2s0cGxxVzF0RXktYjE4Rg?oc=5",
+      "source": "dpo partage",
+      "date": "2026-12-31T05:16:23Z",
+      "lang": "fr",
+      "theme": "normes"
+    },
+    {
       "title": "Chiffrement post-quantique IA : obligations ANSSI et RGPD",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHl6ejBfQnpEeXNfUzBCNm5VdlYtNzJ0WWNuaUthM2xxYzAwRHlTQXRTWG9BRk01NkhEREN2NDdsRUNNbEVUMjU1REtlVXdDVFhCbTdNdzlsc1IzQjYwcXV3MEF5ZkVOenN1bDhtUVc5S2s0cGxxVzF0RXktYjE4Rg?oc=5",
       "source": "dpo partage",
@@ -223,26 +239,10 @@
       "theme": "normes"
     },
     {
-      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5",
-      "source": "National Security Agency (NSA) (.gov)",
-      "date": "2026-12-30T22:03:05Z",
-      "lang": "en",
-      "theme": "quantique"
-    },
-    {
       "title": "Le chiffrement post-quantique arrive sur Android 12 et plus",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjJNN0tMMHBKeXV6VHZzZmw1ZjhhS0Y1OU1TbjdtaE5IdEVHek9oRU9ORmt2bmo1VUtCT2o4aGRkczFVc2Y5NkVMbUhyX3U5Mnc3V3dTSkVzZk5Zai1EanRGc3lydWQxOTQ5Mzh4TlNmS1BSbHFHOU1IUzlNeFRiYWM2T2dRbVdvYjJQaEtsc3FhLUdFY2JnRzVWZw?oc=5",
       "source": "Pasquale Pillitteri",
       "date": "2026-12-30T14:55:14Z",
-      "lang": "fr",
-      "theme": "quantique"
-    },
-    {
-      "title": "Android 12 et versions ultérieures, le chiffrement post-quantique arrive en janvier 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWWJwS3pJR0ZFSGppMG5yaUU3NGdnSVdINmY4R2NncHN5UUlEMDdZU0Jlek9vd1JCTFk3d0h2OWFlOTV5aENLaHpyaFFkcWpMMmh1RnFMSzNBeXY2V0M1SnM5Sm0ybWJlSUliZGctRlBLLXBSZHprd0hGb3h5bDF6RjRqU0hpUnlzdFN2MEt1a1NJTVhxb2RJUjIyN21SeUwwbTgxRWZGVWY?oc=5",
-      "source": "Meteora Web",
-      "date": "2026-12-30T14:24:56Z",
       "lang": "fr",
       "theme": "quantique"
     }
